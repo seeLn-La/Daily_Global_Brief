@@ -1,0 +1,1324 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T19:24:39.783154+00:00",
+  "categories": {
+    "technology": {
+      "name_zh": "科技",
+      "name_en": "Technology",
+      "articles": [
+        {
+          "summary_zh": "Hacking Group 声称患者在治疗平台LifeStance 违反数据",
+          "summary_en": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+          "published": "2026-12-02T19:08:06+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.23
+        },
+        {
+          "summary_zh": "索尼将新编的随身听技术纳入其最新的外部发援会",
+          "summary_en": "Sony has integrated newfangled Walkman tech into its latest external DAC",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/",
+          "published": "2026-12-02T18:26:13+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.06
+        },
+        {
+          "summary_zh": "如何用新材料将铜制成内部芯片",
+          "summary_en": "How new materials can beat copper for internal chip wiring",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+          "published": "2026-12-02T17:05:18+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.72
+        },
+        {
+          "summary_zh": "Google说,它新的双子座4语音模式更快,并且可以在你说话之前说话",
+          "summary_en": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "published": "2026-12-02T14:01:43-05:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.21
+        },
+        {
+          "summary_zh": "他们杀了人 一个杀了一只狗 DHS雇用了他们",
+          "summary_en": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
+          "published": "2026-12-02T17:52:13+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.92
+        },
+        {
+          "summary_zh": "下载:Nvidia的芯片走私和噪音伤害动物",
+          "summary_en": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+          "published": "2026-12-02T13:10:00+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.74
+        },
+        {
+          "summary_zh": "Warren Wyden质疑Nvidia是否改变会计做法以隐藏可疑芯片销售",
+          "summary_en": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+          "published": "2026-12-02T18:57:56+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.69
+        },
+        {
+          "summary_zh": "瓦洛克要加入云飞了",
+          "summary_en": "Varlock is joining Cloudflare",
+          "source": "Cloudflare Blog",
+          "source_type": "first_party",
+          "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+          "published": "2026-12-02T14:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.15
+        },
+        {
+          "summary_zh": "三件关于黄詹森的外遇 和中国获得Nvidia芯片 从他的国会证词",
+          "summary_en": "3 takeaways about Jensen Huang's affair and China's access to Nvidia chips from his Congress testimony",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/jensen-huang-testimony-takeaways-closed-door-congress-alice-huang-china-2026-12",
+          "published": "2026-12-02T16:45:30+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.14
+        },
+        {
+          "summary_zh": "我是如何在Minecraft公司制造RISC-V CPU的",
+          "summary_en": "How I Made a RISC-V CPU in Minecraft",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+          "published": "2026-12-02T17:49:36+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.1
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+          "published": "2026-12-02T19:08:06+00:00"
+        },
+        {
+          "summary": "Sony has integrated newfangled Walkman tech into its latest external DAC",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/",
+          "published": "2026-12-02T18:26:13+00:00"
+        },
+        {
+          "summary": "How new materials can beat copper for internal chip wiring",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+          "published": "2026-12-02T17:05:18+00:00"
+        },
+        {
+          "summary": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+          "published": "2026-12-02T17:02:00+00:00"
+        },
+        {
+          "summary": "Android’s new voice broadcasting feature could make noisy places more accessible",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+          "published": "2026-12-02T17:00:02+00:00"
+        },
+        {
+          "summary": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "published": "2026-12-02T19:21:36+00:00"
+        },
+        {
+          "summary": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+          "published": "2026-12-02T19:10:51+00:00"
+        },
+        {
+          "summary": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "published": "2026-12-02T14:01:43-05:00"
+        },
+        {
+          "summary": "Xbox is cracking down on achievement stacking",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+          "published": "2026-12-02T14:00:00-05:00"
+        },
+        {
+          "summary": "This big and bold Bose Bluetooth speaker is $120 off right now",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+          "published": "2026-12-02T13:52:33-05:00"
+        },
+        {
+          "summary": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+          "published": "2026-12-02T13:23:07-05:00"
+        },
+        {
+          "summary": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
+          "published": "2026-12-02T17:52:13+00:00"
+        },
+        {
+          "summary": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+          "published": "2026-12-02T17:28:50+00:00"
+        },
+        {
+          "summary": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+          "published": "2026-12-02T13:10:00+00:00"
+        },
+        {
+          "summary": "How renewables can work together for cheaper power",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+          "published": "2026-12-02T17:01:00+00:00"
+        },
+        {
+          "summary": "The Energy Department Wants to Fund the Most Out There New Ideas for Power It Can Find",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/",
+          "published": "2026-12-02T17:00:00+00:00"
+        },
+        {
+          "summary": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+          "published": "2026-12-02T18:57:56+00:00"
+        },
+        {
+          "summary": "We just crossed an ominous global warming threshold",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/",
+          "published": "2026-12-02T16:54:28+00:00"
+        },
+        {
+          "summary": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+          "published": "2026-12-02T16:53:30+00:00"
+        },
+        {
+          "summary": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+          "published": "2026-12-02T16:32:33+00:00"
+        },
+        {
+          "summary": "Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/",
+          "published": "2026-12-02T12:00:00+00:00"
+        },
+        {
+          "summary": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+          "published": "2026-12-02T16:00:00+00:00"
+        },
+        {
+          "summary": "Varlock is joining Cloudflare",
+          "source": "Cloudflare Blog",
+          "source_type": "first_party",
+          "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+          "published": "2026-12-02T14:00:00+00:00"
+        },
+        {
+          "summary": "3 takeaways about Jensen Huang's affair and China's access to Nvidia chips from his Congress testimony",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/jensen-huang-testimony-takeaways-closed-door-congress-alice-huang-china-2026-12",
+          "published": "2026-12-02T16:45:30+00:00"
+        },
+        {
+          "summary": "How I Made a RISC-V CPU in Minecraft",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.pureengineering.com/projects/verilog-to-redstone-chip-compiler/",
+          "published": "2026-12-02T17:49:36+00:00"
+        },
+        {
+          "summary": "Fortnite is now available on Linux through Proton",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+          "published": "2026-12-02T17:42:25+00:00"
+        },
+        {
+          "summary": "Professor says West Point fired him for challenging climate science censorship",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+          "published": "2026-12-02T14:01:21+00:00"
+        },
+        {
+          "summary": "这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-02T09:44:03+00:00"
+        },
+        {
+          "summary": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+          "published": "2026-12-02T16:47:26+00:00"
+        },
+        {
+          "summary": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+          "published": "2026-12-02T14:47:09+00:00"
+        },
+        {
+          "summary": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+          "published": "2026-12-02T15:51:19+00:00"
+        },
+        {
+          "summary": "S&P 500 Rises as Nvidia’s Huang Triggers Rotation Out of Tech",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss",
+          "published": "2026-12-02T12:41:47+00:00"
+        },
+        {
+          "summary": "以前修图靠手艺，现在还能靠小艺？",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-02T10:06:36+00:00"
+        },
+        {
+          "summary": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+          "published": "2026-12-02T10:00:00+00:00"
+        },
+        {
+          "summary": "密码学要完了，你的密码也要完了｜附防范指南",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-02T09:52:27+00:00"
+        },
+        {
+          "summary": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-02T09:01:18+00:00"
+        },
+        {
+          "summary": "How Nvidia’s A.I. Chips Were Smuggled Into China",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
+          "published": "2026-12-02T05:09:11+00:00"
+        },
+        {
+          "summary": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+          "source": "Press Releases",
+          "source_type": "first_party",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+          "published": "2026-12-01T16:00:52-05:00"
+        },
+        {
+          "summary": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+          "published": "2026-12-02T03:01:52+00:00"
+        },
+        {
+          "summary": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+          "published": "2026-12-02T00:50:42+00:00"
+        }
+      ]
+    },
+    "business": {
+      "name_zh": "商业",
+      "name_en": "Business",
+      "articles": [
+        {
+          "summary_zh": "Nasdaq 首席执行官 Sees Busy 2027 IPO Breater 之后的 2027",
+          "summary_en": "Nasdaq CEO Sees Busy 2027 After IPO Breather",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/nasdaq-ceo-sees-busy-2027-after-ipo-breather-video",
+          "published": "2026-12-02T17:10:17+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 3.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.74
+        },
+        {
+          "summary_zh": "证交会出版关于投资顾问代理投票责任的指导意见",
+          "summary_en": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+          "source": "Press Releases",
+          "source_type": "first_party",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+          "published": "2026-12-02T13:15:00-05:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.21
+        },
+        {
+          "summary_zh": "更多的工作和较少的移民正在重新塑造劳动力市场",
+          "summary_en": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+          "published": "2026-12-02T18:53:17+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.17
+        },
+        {
+          "summary_zh": "即便今年的大集会之后,",
+          "summary_en": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+          "published": "2026-12-02T18:44:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.13
+        },
+        {
+          "summary_zh": "CEOJensen Huang 撞倒了Nvidia的GTC活动,并点亮了他的旋风号:\"我走了几个星期\".",
+          "summary_en": "CEO Jensen Huang crashes Nvidia's GTC event and makes light of his whirlwind ouster: 'I was gone for a couple weeks'",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/jensen-huang-nvidia-gtc-dc-scrutiny-2026-12",
+          "published": "2026-12-02T16:47:20+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.65
+        },
+        {
+          "summary_zh": "股票移动器:信号、火箭公司、MongoDB(播客)",
+          "summary_en": "Stock Movers: Signet, Rocket Companies, MongoDB (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-02/stock-movers-signet-rocket-companies-mongodb-podcast",
+          "published": "2026-12-02T16:12:51+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.5
+        },
+        {
+          "summary_zh": "Britons说,在网络关闭时打开第二个银行账户",
+          "summary_en": "Open second bank account in case of cyber shutdown, Britons told",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T14:48:03+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.15
+        },
+        {
+          "summary_zh": "CNBC CFO峰会现场更新:AI的未来,政策和经济",
+          "summary_en": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+          "published": "2026-12-02T19:21:51+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.79
+        },
+        {
+          "summary_zh": "Twitch CEO Dan Clancy在掌舵近四年后即将下台",
+          "summary_en": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+          "published": "2026-12-02T18:35:45+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 1.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.6
+        },
+        {
+          "summary_zh": "Twitch的首席执行官下台了",
+          "summary_en": "Twitch’s CEO is stepping down",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+          "published": "2026-12-02T12:47:21-05:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 1.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.4
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "Nasdaq CEO Sees Busy 2027 After IPO Breather",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/nasdaq-ceo-sees-busy-2027-after-ipo-breather-video",
+          "published": "2026-12-02T17:10:17+00:00"
+        },
+        {
+          "summary": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+          "source": "Press Releases",
+          "source_type": "first_party",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+          "published": "2026-12-02T13:15:00-05:00"
+        },
+        {
+          "summary": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+          "published": "2026-12-02T18:53:17+00:00"
+        },
+        {
+          "summary": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+          "published": "2026-12-02T18:44:00+00:00"
+        },
+        {
+          "summary": "Transportation stocks are having a banner year. These 11 stocks get high marks from analysts.",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories",
+          "published": "2026-12-02T18:24:00+00:00"
+        },
+        {
+          "summary": "Titans of Business Mourn Warren Buffett",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/titans-of-business-mourn-warren-buffett-video",
+          "published": "2026-12-02T17:29:45+00:00"
+        },
+        {
+          "summary": "What Warren Buffett Meant for Business, Markets and More",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html",
+          "published": "2026-12-02T13:29:26+00:00"
+        },
+        {
+          "summary": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+          "published": "2026-12-02T17:29:00+00:00"
+        },
+        {
+          "summary": "Nasdaq’s Friedman Sees Busy 2027 After Anthropic-Induced IPO Pause",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/nasdaq-s-friedman-sees-busy-2027-after-anthropic-induced-ipo-pause",
+          "published": "2026-12-02T17:16:47+00:00"
+        },
+        {
+          "summary": "EDF Sees Annual Investment Rising to €30 Billion on New French Nuclear Projects",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/edf-sees-annual-investment-rising-to-30-billion-on-new-french-nuclear-projects",
+          "published": "2026-12-02T17:00:03+00:00"
+        },
+        {
+          "summary": "CEO Jensen Huang crashes Nvidia's GTC event and makes light of his whirlwind ouster: 'I was gone for a couple weeks'",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/jensen-huang-nvidia-gtc-dc-scrutiny-2026-12",
+          "published": "2026-12-02T16:47:20+00:00"
+        },
+        {
+          "summary": "Stock Movers: Signet, Rocket Companies, MongoDB (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-02/stock-movers-signet-rocket-companies-mongodb-podcast",
+          "published": "2026-12-02T16:12:51+00:00"
+        },
+        {
+          "summary": "Stock Movers: Marvell Technology, Macy's, ExxonMobil (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-02/stock-movers-marvell-technology-macy-s-exxonmobil-podcast",
+          "published": "2026-12-02T15:33:30+00:00"
+        },
+        {
+          "summary": "Money-Market Assets Rise to Record $8.5 Trillion, Crane Says",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/us-money-market-assets-rise-to-record-8-52-trillion-crane-says",
+          "published": "2026-12-02T15:30:34+00:00"
+        },
+        {
+          "summary": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+          "published": "2026-12-02T15:28:26+00:00"
+        },
+        {
+          "summary": "Huang At Nvidia Event, Duffy Calls for Probe of FAA Contractor",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-02/huang-at-nvidia-event-duffy-calls-for-probe-of-faa-contractor",
+          "published": "2026-12-02T19:20:22+00:00"
+        },
+        {
+          "summary": "Richard Weize Has Died. He Made Music History, One Boxed Set at a Time.",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/02/arts/music/richard-weize-dead.html",
+          "published": "2026-12-02T19:19:45+00:00"
+        },
+        {
+          "summary": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories",
+          "published": "2026-12-02T19:19:00+00:00"
+        },
+        {
+          "summary": "Microsoft just named a PepsiCo executive as its new chief spokesperson. Read the memo.",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/microsoft-names-pepsico-executive-as-new-spokesperson-read-the-memo-2026-12",
+          "published": "2026-12-02T19:06:41+00:00"
+        },
+        {
+          "summary": "3 reasons Amazon's new AI push got techies psyched",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/amazon-ergo-open-weight-model-trainium-ai-chip-reinvent-2026-12",
+          "published": "2026-12-02T18:49:43+00:00"
+        },
+        {
+          "summary": "Open second bank account in case of cyber shutdown, Britons told",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T14:48:03+00:00"
+        },
+        {
+          "summary": "ChatGPT hits 100 million paid users and expands its Dots agent as it battles for AI market share",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/chatgpt-hits-100-million-paid-users-2026-12",
+          "published": "2026-12-02T14:30:02+00:00"
+        },
+        {
+          "summary": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+          "published": "2026-12-02T19:21:51+00:00"
+        },
+        {
+          "summary": "Decision on Rosebank oil field likely to be pushed into next year",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T17:11:36+00:00"
+        },
+        {
+          "summary": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+          "published": "2026-12-02T18:35:45+00:00"
+        },
+        {
+          "summary": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T16:12:07+00:00"
+        },
+        {
+          "summary": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/02/holiday-retail-stocks-winners-laggards.html",
+          "published": "2026-12-02T17:54:59+00:00"
+        },
+        {
+          "summary": "Stocks making the biggest moves Wednesday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
+          "published": "2026-12-02T17:53:49+00:00"
+        },
+        {
+          "summary": "Twitch’s CEO is stepping down",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+          "published": "2026-12-02T12:47:21-05:00"
+        },
+        {
+          "summary": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+          "published": "2026-12-02T17:39:37+00:00"
+        },
+        {
+          "summary": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-02T15:15:51+00:00"
+        },
+        {
+          "summary": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "published": "2026-12-02T16:55:23+00:00"
+        },
+        {
+          "summary": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "published": "2026-12-02T13:01:50+00:00"
+        },
+        {
+          "summary": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+          "published": "2026-12-02T13:00:00+00:00"
+        },
+        {
+          "summary": "MOV-Evol: Evolving Procedural Memory for Agents Through Maturation, Orchestration, and Valuation",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.01258",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.02456",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00548",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "AlphaCrafter: Harnessing Multi-Agent Workflows for Cross-Sectional Quantitative Trading",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2605.05580",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Same Storm, Two Satellites: Measuring Acquisition Sensitivity in Learned Tropical Cyclone Intensity Estimates",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00055",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Leave-Window-Out: Optimal Variance and Estimation Rates for Markovian Missing Mass",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00443",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Sharp Minimax Rates for Learning Lipschitz Operators under Product Measures",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00555",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Convergence Rates of GP-UCB with Estimated Covariance Parameters",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.01049",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-02T01:50:37+00:00"
+        },
+        {
+          "summary": "China’s communists have too much faith in the stock market",
+          "source": "Finance & economics",
+          "source_type": "original_reporting",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+          "published": "2026-12-01T20:29:23+00:00"
+        },
+        {
+          "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+          "source": "FRB: Press Release - All Releases",
+          "source_type": "first_party",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+          "published": "2026-12-01T21:00:00+00:00"
+        },
+        {
+          "summary": "3 unexpected devices you can run off a 10,000mAh power bank",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2329592/unexpected-devices-run-off-10000-mah-power-bank/",
+          "published": "2026-12-01T21:00:00+00:00"
+        },
+        {
+          "summary": "Youngsters are AI-proofing their future careers",
+          "source": "Finance & economics",
+          "source_type": "original_reporting",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+          "published": "2026-12-01T19:47:54+00:00"
+        }
+      ]
+    },
+    "ai": {
+      "name_zh": "AI 发展",
+      "name_en": "AI Development",
+      "articles": [
+        {
+          "summary_zh": "培训后 NVIDIA 尼莫特龙 在您的科学领域提高精确度",
+          "summary_en": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+          "published": "2026-12-02T17:00:00+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 2.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 13.4
+        },
+        {
+          "summary_zh": "引入 MollmoWeb 2: 以强化学习推进开放式视觉网络代理",
+          "summary_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "published": "2026-12-02T15:59:23+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 2.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 11.65
+        },
+        {
+          "summary_zh": "多代理人工智能平台 整合大气科学中状态AI预测模型",
+          "summary_en": "A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00613",
+          "published": "2026-12-02T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 10.7
+        },
+        {
+          "summary_zh": "更短的序列, 更快的模型: 序列长度压缩作为 LLM 培训和推论的可堆叠初始",
+          "summary_en": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.02368",
+          "published": "2026-12-02T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 10.7
+        },
+        {
+          "summary_zh": "给更多人带来点数 ChatGPT",
+          "summary_en": "Bringing dots to more people in ChatGPT",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "published": "2026-12-02T00:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.15
+        },
+        {
+          "summary_zh": "Sequoia, Index, and Bessemer 背着Ora的7500美元赌注,让网络为AI代理准备好.",
+          "summary_en": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "published": "2026-12-02T13:00:00+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 2.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.7
+        },
+        {
+          "summary_zh": "向中国公司出售AI训练数据在华盛顿引起警醒",
+          "summary_en": "Sales of AI training data to Chinese companies are raising the alarm in Washington",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/us-ai-training-firms-face-scrutiny-for-deals-china-2026-12",
+          "published": "2026-12-02T17:54:07+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 2.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.42
+        },
+        {
+          "summary_zh": "谁用A. I. 几乎没有人。",
+          "summary_en": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+          "published": "2026-12-02T17:22:35+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.29
+        },
+        {
+          "summary_zh": "OpenAI 每月20美元加一层,",
+          "summary_en": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "published": "2026-12-02T14:30:00+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.57
+        },
+        {
+          "summary_zh": "带有CodonFM 5B的推进蛋白质表达式和预测的可变效果",
+          "summary_en": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+          "published": "2026-12-02T18:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 12.65
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+          "published": "2026-12-02T17:00:00+00:00"
+        },
+        {
+          "summary": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+          "published": "2026-12-02T18:00:00+00:00"
+        },
+        {
+          "summary": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+          "published": "2026-12-02T15:10:00+00:00"
+        },
+        {
+          "summary": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "published": "2026-12-02T15:59:23+00:00"
+        },
+        {
+          "summary": "A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00613",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00909",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Do AI Systems Zone Out? Functional Homeostasis and Graceful Degradation in LLM Agents under Cognitive Load",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.01076",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00864",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.02368",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "published": "2026-12-02T15:06:47+00:00"
+        },
+        {
+          "summary": "Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00256",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Tracing the Decline in Harmful-Prompt Refusal During Post-Training",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00274",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.00510",
+          "published": "2026-12-02T00:00:00-05:00"
+        },
+        {
+          "summary": "Bringing dots to more people in ChatGPT",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "published": "2026-12-02T00:00:00+00:00"
+        },
+        {
+          "summary": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+          "published": "2026-12-01T19:58:05+00:00"
+        },
+        {
+          "summary": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "published": "2026-12-02T13:00:00+00:00"
+        },
+        {
+          "summary": "Sales of AI training data to Chinese companies are raising the alarm in Washington",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/us-ai-training-firms-face-scrutiny-for-deals-china-2026-12",
+          "published": "2026-12-02T17:54:07+00:00"
+        },
+        {
+          "summary": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "published": "2026-12-02T14:35:00+00:00"
+        },
+        {
+          "summary": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+          "published": "2026-12-02T17:22:35+00:00"
+        },
+        {
+          "summary": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "published": "2026-12-02T14:30:00+00:00"
+        },
+        {
+          "summary": "Truss: A programming language optimized for agent-written software",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://github.com/finiteloop/truss",
+          "published": "2026-12-02T18:51:35+00:00"
+        },
+        {
+          "summary": "Finding faster quantum algorithms with agents and formal verification",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+          "published": "2026-12-02T16:20:23+00:00"
+        },
+        {
+          "summary": "There’s a lot of open-source robotics data all of a sudden",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+          "published": "2026-12-01T20:50:04+00:00"
+        },
+        {
+          "summary": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+          "published": "2026-12-01T20:16:23+00:00"
+        },
+        {
+          "summary": "Meta’s Muse Charm is officially on sale",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+          "published": "2026-12-01T20:11:18+00:00"
+        }
+      ]
+    }
+  }
+}
