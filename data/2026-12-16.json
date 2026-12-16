@@ -1,0 +1,1394 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T10:42:14.997936+00:00",
+  "categories": {
+    "technology": {
+      "name_zh": "科技",
+      "name_en": "Technology",
+      "articles": [
+        {
+          "summary_zh": "Nvidia的芯片如何转化人工智能技术",
+          "summary_en": "How Nvidia’s Chips Transformed A.I. Technology",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
+          "published": "2026-12-16T10:06:29+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.65
+        },
+        {
+          "summary_zh": "见见Dating App创始人 右翼极端主义者想为总统奔跑",
+          "summary_en": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
+          "published": "2026-12-16T10:30:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.25
+        },
+        {
+          "summary_zh": "介绍 AI @ 工作",
+          "summary_en": "Introducing AI @ Work",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+          "published": "2026-12-16T10:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.12
+        },
+        {
+          "summary_zh": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+          "summary_en": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-16T00:18:55+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 3.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.7
+        },
+        {
+          "summary_zh": "我从LinkedIn公司被解雇了35年 失去我的工作 证明是一种祝福。",
+          "summary_en": "I was laid off from LinkedIn after 35 years in tech. Losing my job turned out to be a blessing.",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/linkedin-tech-industry-layoff-job-search-advice-retirement-acting-2026-12",
+          "published": "2026-12-16T09:56:01+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.61
+        },
+        {
+          "summary_zh": "G20 Wins 包括美中芯片合作,",
+          "summary_en": "G20 Wins Include US-China Chip Cooperation After Private Dinner",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/g20-wins-include-us-china-chip-cooperation-after-private-dinner",
+          "published": "2026-12-16T09:30:13+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.5
+        },
+        {
+          "summary_zh": "特朗普告诉习近平美国愿意向中国出口更多芯片,新华社说:",
+          "summary_en": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+          "published": "2026-12-16T07:58:06+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.12
+        },
+        {
+          "summary_zh": "LG首次亮相 下一部微小RGB电视技术 来到CES 2027",
+          "summary_en": "LG debuts its next Micro RGB TV tech coming to CES 2027",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
+          "published": "2026-12-16T01:00:00+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.87
+        },
+        {
+          "summary_zh": "Allstate终于承认 大规模技术故障 是由AI驱动的网络攻击造成的",
+          "summary_en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "published": "2026-12-15T23:48:41+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.58
+        },
+        {
+          "summary_zh": "菲亚特EV,9990欧元",
+          "summary_en": "Fiat EV for €9990",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+          "published": "2026-12-16T09:57:20+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.31
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "How Nvidia’s Chips Transformed A.I. Technology",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
+          "published": "2026-12-16T10:06:29+00:00"
+        },
+        {
+          "summary": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
+          "published": "2026-12-16T10:30:00+00:00"
+        },
+        {
+          "summary": "Introducing AI @ Work",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+          "published": "2026-12-16T10:00:00+00:00"
+        },
+        {
+          "summary": "早报｜iPhone Duo壁纸将支持动态变色/iOS 27.4 Beta推送/高通联发科旗舰芯片再涨价",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-16T00:18:55+00:00"
+        },
+        {
+          "summary": "I was laid off from LinkedIn after 35 years in tech. Losing my job turned out to be a blessing.",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/linkedin-tech-industry-layoff-job-search-advice-retirement-acting-2026-12",
+          "published": "2026-12-16T09:56:01+00:00"
+        },
+        {
+          "summary": "G20 Wins Include US-China Chip Cooperation After Private Dinner",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/g20-wins-include-us-china-chip-cooperation-after-private-dinner",
+          "published": "2026-12-16T09:30:13+00:00"
+        },
+        {
+          "summary": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-16T06:16:54+00:00"
+        },
+        {
+          "summary": "Vimeo Promo Codes: 40% Off This December 2026",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/vimeo-promo-code/",
+          "published": "2026-12-16T06:00:00+00:00"
+        },
+        {
+          "summary": "Ulta Promo Codes: Up to 20% Off in December 2026",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/ulta-coupon/",
+          "published": "2026-12-16T06:00:00+00:00"
+        },
+        {
+          "summary": "HBO Max Promo Code: 50% Off | December 2026",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/max-promo-code/",
+          "published": "2026-12-16T06:00:00+00:00"
+        },
+        {
+          "summary": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+          "published": "2026-12-16T07:58:06+00:00"
+        },
+        {
+          "summary": "LG debuts its next Micro RGB TV tech coming to CES 2027",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
+          "published": "2026-12-16T01:00:00+00:00"
+        },
+        {
+          "summary": "The U.S. Has the Chips but China Controls the Robots",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+          "published": "2026-12-16T06:52:43+00:00"
+        },
+        {
+          "summary": "NASA probe reveals a heliosphere structure we've never seen before",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/",
+          "published": "2026-12-16T04:43:02+00:00"
+        },
+        {
+          "summary": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "published": "2026-12-15T23:48:41+00:00"
+        },
+        {
+          "summary": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "published": "2026-12-16T03:42:00+00:00"
+        },
+        {
+          "summary": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+          "published": "2026-12-16T03:15:56+00:00"
+        },
+        {
+          "summary": "Fiat EV for €9990",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+          "published": "2026-12-16T09:57:20+00:00"
+        },
+        {
+          "summary": "Why you should never ignore updates on your iOS device",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices/",
+          "published": "2026-12-15T18:00:00+00:00"
+        },
+        {
+          "summary": "North Korea behind 83% of global crypto theft in 2026, report says",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+          "published": "2026-12-16T09:09:48+00:00"
+        },
+        {
+          "summary": "Sky blue is the future of LG’s RGB LED TVs",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+          "published": "2026-12-15T20:00:00-05:00"
+        },
+        {
+          "summary": "Will a cuter robot get physical AI into homes faster?",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "published": "2026-12-15T20:28:45+00:00"
+        },
+        {
+          "summary": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+          "published": "2026-12-16T00:28:40+00:00"
+        },
+        {
+          "summary": "AI attack tools are making margin calls on tech debt",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "published": "2026-12-16T03:26:39+00:00"
+        },
+        {
+          "summary": "FDA approves unproven blood test for multiple cancers; experts wary",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+          "published": "2026-12-15T23:33:33+00:00"
+        },
+        {
+          "summary": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
+          "published": "2026-12-16T01:04:02+00:00"
+        },
+        {
+          "summary": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+          "published": "2026-12-15T18:49:20+00:00"
+        },
+        {
+          "summary": "Muse AI now has a Windows app",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+          "published": "2026-12-15T13:46:25-05:00"
+        },
+        {
+          "summary": "Gemini’s computer use is now free on Mac",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "published": "2026-12-15T16:45:14-05:00"
+        },
+        {
+          "summary": "I figured out how to handle cell phones in my classroom",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+          "published": "2026-12-16T04:54:00+00:00"
+        },
+        {
+          "summary": "Skylight’s latest smart calendars have returned to their best price of the year",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+          "published": "2026-12-15T15:30:00-05:00"
+        },
+        {
+          "summary": "Claude now lets you create widgets on iOS and Android",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "published": "2026-12-15T12:24:20+00:00"
+        },
+        {
+          "summary": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+          "published": "2026-12-15T19:44:38+00:00"
+        },
+        {
+          "summary": "Google announces Lyria 4 music AI with more \"creative control\"",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+          "published": "2026-12-15T18:00:31+00:00"
+        },
+        {
+          "summary": "Apple Music introduces Selfie Sing",
+          "source": "Apple Newsroom",
+          "source_type": "first_party",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/",
+          "published": "2026-12-15T14:59:07.243000+00:00"
+        },
+        {
+          "summary": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-15T13:13:03+00:00"
+        },
+        {
+          "summary": "Apple begins Mac mini final assembly in Houston",
+          "source": "Apple Newsroom",
+          "source_type": "first_party",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+          "published": "2026-12-15T12:00:05.709000+00:00"
+        },
+        {
+          "summary": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+          "published": "2026-12-15T13:59:21+00:00"
+        },
+        {
+          "summary": "28.98 万元起！问界 M7 又更新了，而且是大更新",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1701851?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-15T11:12:01+00:00"
+        }
+      ]
+    },
+    "business": {
+      "name_zh": "商业",
+      "name_en": "Business",
+      "articles": [
+        {
+          "summary_zh": "纽约美联储总裁约翰·威廉姆斯 刚刚给央行的指点了吗? 高盛以为然.",
+          "summary_en": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+          "published": "2026-12-16T09:23:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 3.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.97
+        },
+        {
+          "summary_zh": "强盛的股票回归不是绿灯:市场分析",
+          "summary_en": "Strong Stocks Rebound Is No Green Light: Market Analysis",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-16/strong-stocks-rebound-is-no-green-light-3-minutes-mliv-video",
+          "published": "2026-12-16T08:25:35+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 3.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.73
+        },
+        {
+          "summary_zh": "2027年,巴克莱股票比任何大银行都更上一层楼",
+          "summary_en": "Barclays Stock Has More Implied Upside Than Any Big Bank in 2027",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/barclays-stock-has-more-implied-upside-than-any-big-bank-in-2027",
+          "published": "2026-12-16T06:15:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 3.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.19
+        },
+        {
+          "summary_zh": "卡蒂尔家族曾经拥有的吉尔德时代豪宅以6500万美元上市. 进去看看",
+          "summary_en": "A Gilded Age mansion once owned by the Cartier family is on the market for $65 million. Take a look inside.",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/see-inside-gilded-age-mansion-for-sale-new-york-2026-12",
+          "published": "2026-12-16T10:10:01+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.17
+        },
+        {
+          "summary_zh": "联合王国的通货膨胀率仍为3.6%",
+          "summary_en": "UK inflation rate remains at 3.6%",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T09:11:30+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.92
+        },
+        {
+          "summary_zh": "如何保护你的私人信息 从黑客",
+          "summary_en": "How to Protect Your Private Information From Hackers",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
+          "published": "2026-12-16T10:04:28+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.14
+        },
+        {
+          "summary_zh": "当 Redaction 中断调试时: 在 LLM 代理追踪中测量和减轻诊断信息损失",
+          "summary_en": "When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23685",
+          "published": "2026-12-16T00:00:00-05:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.0,
+            "ai": 3.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.87
+        },
+        {
+          "summary_zh": "LEXICON: 使因子在股票回归预测中与语言组合的锁定对象交谈",
+          "summary_en": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23417",
+          "published": "2026-12-16T00:00:00-05:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.87
+        },
+        {
+          "summary_zh": "道家和纳斯达克家已经抹去了他们的2026年收益. 这些市场仍然领先",
+          "summary_en": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+          "published": "2026-12-16T10:12:03+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.68
+        },
+        {
+          "summary_zh": "Vanta裁掉16%的员工,CEO说公司在成长时变得比较迟钝",
+          "summary_en": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+          "published": "2026-12-16T06:45:18+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 1.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.81
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+          "published": "2026-12-16T09:23:00+00:00"
+        },
+        {
+          "summary": "Strong Stocks Rebound Is No Green Light: Market Analysis",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-16/strong-stocks-rebound-is-no-green-light-3-minutes-mliv-video",
+          "published": "2026-12-16T08:25:35+00:00"
+        },
+        {
+          "summary": "Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-16/pimco-bonds-signal-confidence-in-fed-s-inflation-fight-video",
+          "published": "2026-12-16T08:00:34+00:00"
+        },
+        {
+          "summary": "UBS’s Baweja Sees Attractive AI Stock Entry Point Within Weeks",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/ubs-s-baweja-sees-attractive-ai-stock-entry-point-within-weeks",
+          "published": "2026-12-16T10:29:07+00:00"
+        },
+        {
+          "summary": "Barclays Stock Has More Implied Upside Than Any Big Bank in 2027",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/barclays-stock-has-more-implied-upside-than-any-big-bank-in-2027",
+          "published": "2026-12-16T06:15:00+00:00"
+        },
+        {
+          "summary": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/india-s-pmi-trade-deals-give-rbi-room-to-tackle-high-inflation",
+          "published": "2026-12-16T10:12:17+00:00"
+        },
+        {
+          "summary": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
+          "published": "2026-12-16T10:11:00+00:00"
+        },
+        {
+          "summary": "A Gilded Age mansion once owned by the Cartier family is on the market for $65 million. Take a look inside.",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/see-inside-gilded-age-mansion-for-sale-new-york-2026-12",
+          "published": "2026-12-16T10:10:01+00:00"
+        },
+        {
+          "summary": "Stock Movers: Vestas, STMicro, Imperial Brands (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-16/stock-movers-vestas-stmicro-imperial-brands-podcast",
+          "published": "2026-12-16T10:05:48+00:00"
+        },
+        {
+          "summary": "Nvidia, EU Both Get to Claim Court Wins Over Deal-Probe Blunder",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-eu-both-get-to-claim-court-wins-over-deal-probe-blunder",
+          "published": "2026-12-16T09:22:10+00:00"
+        },
+        {
+          "summary": "UK inflation rate remains at 3.6%",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T09:11:30+00:00"
+        },
+        {
+          "summary": "Stock Movers: Vestas, ST Micro, Gerresheimer (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-16/stock-movers-vestas-st-micro-gerresheimer-podcast",
+          "published": "2026-12-16T09:09:46+00:00"
+        },
+        {
+          "summary": "A Chinese founder in California who's exiting the auto market says AI will wipe out 95% of car companies",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/jia-yueting-faraday-future-sell-ai-vanish-95-percent-automakers-2026-12",
+          "published": "2026-12-16T08:03:11+00:00"
+        },
+        {
+          "summary": "MrBeast took over the Colosseum in Rome. Historians say he fits right in.",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/mrbeasts-colosseum-takeover-has-ancient-parallels-historians-say-2026-12",
+          "published": "2026-12-16T10:30:01+00:00"
+        },
+        {
+          "summary": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+          "published": "2026-12-16T10:30:00+00:00"
+        },
+        {
+          "summary": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
+          "published": "2026-12-16T10:28:00+00:00"
+        },
+        {
+          "summary": "Scopely hired former professional poker players as product managers. Its co-CEO says their unusual résumés were part of the appeal.",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/scopely-co-ceo-value-unconventional-resume-hiring-2026-12",
+          "published": "2026-12-16T06:21:42+00:00"
+        },
+        {
+          "summary": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T10:05:00+00:00"
+        },
+        {
+          "summary": "How to Protect Your Private Information From Hackers",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
+          "published": "2026-12-16T10:04:28+00:00"
+        },
+        {
+          "summary": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
+          "published": "2026-12-16T10:04:22+00:00"
+        },
+        {
+          "summary": "How Hackers Are Stealing Your Deepest Secrets",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+          "published": "2026-12-16T10:02:31+00:00"
+        },
+        {
+          "summary": "Government to propose £150 fee on all households to fund BBC",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T09:09:25+00:00"
+        },
+        {
+          "summary": "When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23685",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "Blockchain-Enabled P2P Energy Trading in Interconnected Microgrids Using Hybrid PSO-DE Optimization",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23029",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23042",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "Tunable Tool-Call Rates in LLM Agents via Representation Steering",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2608.25198",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23417",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "Learning After Commitment: Minimax Rates for Irreversible Shortlists Across Related Bandits",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.24009",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "When Fabricated Risk Histories Alter LLM Trading Decisions",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.22990",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "Same Market, Different Pixels: Can Invariance Training Repair Financial Vision Models?",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.22999",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+          "published": "2026-12-16T10:12:03+00:00"
+        },
+        {
+          "summary": "Tesco plans grocery deliveries by drone",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-16T07:44:32+00:00"
+        },
+        {
+          "summary": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+          "published": "2026-12-16T00:14:11+00:00"
+        },
+        {
+          "summary": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+          "published": "2026-12-16T03:40:23+00:00"
+        },
+        {
+          "summary": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+          "published": "2026-12-16T07:26:47+00:00"
+        },
+        {
+          "summary": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+          "published": "2026-12-16T06:45:18+00:00"
+        },
+        {
+          "summary": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+          "published": "2026-12-16T00:12:24+00:00"
+        },
+        {
+          "summary": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "published": "2026-12-15T23:35:00+00:00"
+        },
+        {
+          "summary": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+          "published": "2026-12-16T00:30:00+00:00"
+        },
+        {
+          "summary": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+          "published": "2026-12-15T18:44:04+00:00"
+        },
+        {
+          "summary": "The New York Times reaches AI licensing deal with Google",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "published": "2026-12-15T16:09:49-05:00"
+        },
+        {
+          "summary": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+          "source": "Press Releases",
+          "source_type": "first_party",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+          "published": "2026-12-15T13:00:14-05:00"
+        },
+        {
+          "summary": "Can AI models think creatively? Scientists fed them fake universes to find out",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+          "published": "2026-12-16T01:02:34+00:00"
+        },
+        {
+          "summary": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+          "published": "2026-12-15T16:42:22+00:00"
+        },
+        {
+          "summary": "Europe’s banks measure up to America’s better than you might think",
+          "source": "Finance & economics",
+          "source_type": "original_reporting",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+          "published": "2026-12-15T19:20:17+00:00"
+        },
+        {
+          "summary": "The satellite launch market is broken—how might we fix it?",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+          "published": "2026-12-15T14:55:42+00:00"
+        },
+        {
+          "summary": "The Download: Teaching robots to move and the AI clone economy",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+          "published": "2026-12-15T13:10:00+00:00"
+        }
+      ]
+    },
+    "ai": {
+      "name_zh": "AI 发展",
+      "name_en": "AI Development",
+      "articles": [
+        {
+          "summary_zh": "通过大语言模型代理人在城市中协调参与性遥感",
+          "summary_en": "Coordinated Participatory Sensing in Cities through Large Language Model Agents",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23952",
+          "published": "2026-12-16T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 12.87
+        },
+        {
+          "summary_zh": "SCoRe: 捍卫 LLM 防止数据中毒的预培训 与源头条件回收",
+          "summary_en": "SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23293",
+          "published": "2026-12-16T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 3.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 11.87
+        },
+        {
+          "summary_zh": "德意志电信公司如何将对话转化为连接",
+          "summary_en": "How Deutsche Telekom turns conversation into connection",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "published": "2026-12-16T00:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 10.32
+        },
+        {
+          "summary_zh": "对游戏开发者有什么新意:DirectX Shader Model 6.10和RTX Mega几何",
+          "summary_en": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+          "published": "2026-12-15T18:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.82
+        },
+        {
+          "summary_zh": "在 SageMaker AI 优化器中监测、比较和改进模式与基因AI 在线模型监测",
+          "summary_en": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+          "published": "2026-12-15T19:22:56+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 2.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.67
+        },
+        {
+          "summary_zh": "Google Flow中更有用的创意代理",
+          "summary_en": "A more helpful creative agent in Google Flow",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "published": "2026-12-15T18:00:00+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 2.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.32
+        },
+        {
+          "summary_zh": "Google Research 2026:提出大胆的问题,加速突破",
+          "summary_en": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+          "source": "The latest research from Google",
+          "source_type": "first_party",
+          "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+          "published": "2026-12-15T20:59:02+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.07
+        },
+        {
+          "summary_zh": "Lyria 4: 将音乐生成发展为共同制作",
+          "summary_en": "Lyria 4: Evolving music generation into co-production",
+          "source": "Google DeepMind News",
+          "source_type": "first_party",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "published": "2026-12-15T18:01:30+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.33
+        },
+        {
+          "summary_zh": "NVIDIA Kumo-Labs  Tabular 语言预测模型将 Tabular In-Context 学习到 LLMS",
+          "summary_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "published": "2026-12-15T18:00:53+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.33
+        },
+        {
+          "summary_zh": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+          "summary_en": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-16T09:31:35+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 2.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.51
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "Coordinated Participatory Sensing in Cities through Large Language Model Agents",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23952",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "Training LLM Agents to Recover from Tool-Response Interruptions",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23508",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.24593",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.24687",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23293",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.24385",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "Adaptive Execution for Out-of-Core LLM Inference",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.22987",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "Pareto Frontier of LLM Test-Time Compute: Adaptive Rollouts and Voting Under Token Budgets",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.23018",
+          "published": "2026-12-16T00:00:00-05:00"
+        },
+        {
+          "summary": "How Deutsche Telekom turns conversation into connection",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "published": "2026-12-16T00:00:00+00:00"
+        },
+        {
+          "summary": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "published": "2026-12-15T16:00:00+00:00"
+        },
+        {
+          "summary": "Dynamic Weird Machine Programming",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "published": "2026-12-15T18:00:00+00:00"
+        },
+        {
+          "summary": "The judgement bubble",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "published": "2026-12-15T18:00:00+00:00"
+        },
+        {
+          "summary": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+          "published": "2026-12-15T18:00:00+00:00"
+        },
+        {
+          "summary": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+          "published": "2026-12-15T19:22:56+00:00"
+        },
+        {
+          "summary": "A more helpful creative agent in Google Flow",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "published": "2026-12-15T18:00:00+00:00"
+        },
+        {
+          "summary": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+          "source": "The latest research from Google",
+          "source_type": "first_party",
+          "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+          "published": "2026-12-15T20:59:02+00:00"
+        },
+        {
+          "summary": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+          "published": "2026-12-15T20:43:18+00:00"
+        },
+        {
+          "summary": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+          "published": "2026-12-15T16:39:10+00:00"
+        },
+        {
+          "summary": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+          "published": "2026-12-15T16:32:34+00:00"
+        },
+        {
+          "summary": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "source": "The GitHub Blog",
+          "source_type": "first_party",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "published": "2026-12-15T16:00:00+00:00"
+        },
+        {
+          "summary": "How scientists really use AI, according to new data",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "published": "2026-12-15T15:00:00+00:00"
+        },
+        {
+          "summary": "Lyria 4: Evolving music generation into co-production",
+          "source": "Google DeepMind News",
+          "source_type": "first_party",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "published": "2026-12-15T18:01:30+00:00"
+        },
+        {
+          "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "published": "2026-12-15T18:00:53+00:00"
+        },
+        {
+          "summary": "3 things we learned from 60 million AI interactions",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "published": "2026-12-15T14:00:00+00:00"
+        },
+        {
+          "summary": "How Gemini 4 is helping scientists accelerate their research",
+          "source": "Google DeepMind News",
+          "source_type": "first_party",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "published": "2026-12-15T17:53:30+00:00"
+        },
+        {
+          "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "published": "2026-12-15T15:47:52+00:00"
+        },
+        {
+          "summary": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "published": "2026-12-15T15:13:08+00:00"
+        },
+        {
+          "summary": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-16T09:31:35+00:00"
+        },
+        {
+          "summary": "AI agents are running into a busywork problem",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+          "published": "2026-12-15T19:48:51+00:00"
+        },
+        {
+          "summary": "A new kind of cyberattack is targeting coding agents",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "published": "2026-12-15T20:49:47+00:00"
+        },
+        {
+          "summary": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+          "published": "2026-12-16T09:15:56+00:00"
+        },
+        {
+          "summary": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+          "published": "2026-12-16T01:16:48+00:00"
+        },
+        {
+          "summary": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "published": "2026-12-15T12:41:58+00:00"
+        },
+        {
+          "summary": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://github.com/yazinsai/localgpt",
+          "published": "2026-12-16T04:35:52+00:00"
+        },
+        {
+          "summary": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+          "published": "2026-12-15T20:01:22+00:00"
+        },
+        {
+          "summary": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "published": "2026-12-15T12:00:00+00:00"
+        }
+      ]
+    }
+  }
+}
