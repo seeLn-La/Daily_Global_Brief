@@ -1,0 +1,1387 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T03:24:19.090742+00:00",
+  "categories": {
+    "technology": {
+      "name_zh": "科技",
+      "name_en": "Technology",
+      "articles": [
+        {
+          "summary_zh": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "summary_en": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "published": "2026-12-18T01:02:00+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.71
+        },
+        {
+          "summary_zh": "2026 年度单词：AI 时代，我们更需要「能动性」",
+          "summary_en": "2026 年度单词：AI 时代，我们更需要「能动性」",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-18T03:07:10+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.23
+        },
+        {
+          "summary_zh": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "summary_en": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "published": "2026-12-17T21:01:55-05:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.96
+        },
+        {
+          "summary_zh": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+          "summary_en": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+          "published": "2026-12-18T02:34:47+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.6
+        },
+        {
+          "summary_zh": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "summary_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "source": "The GitHub Blog",
+          "source_type": "first_party",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "published": "2026-12-17T23:34:10+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.54
+        },
+        {
+          "summary_zh": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+          "summary_en": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+          "published": "2026-12-18T00:09:49+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.49
+        },
+        {
+          "summary_zh": "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "summary_en": "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+          "published": "2026-12-17T19:18:22+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.28
+        },
+        {
+          "summary_zh": "The Gear That’s Helping Me Become a Minimalist Traveler",
+          "summary_en": "The Gear That’s Helping Me Become a Minimalist Traveler",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+          "published": "2026-12-17T23:18:08+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.28
+        },
+        {
+          "summary_zh": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "summary_en": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T23:22:33+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.79
+        },
+        {
+          "summary_zh": "Howard Lutnick Blames Everyone Else Over Nvidia Chip Smuggling",
+          "summary_en": "Howard Lutnick Blames Everyone Else Over Nvidia Chip Smuggling",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/howard-lutnick-blames-everyone-else-over-nvidia-chip-smuggling",
+          "published": "2026-12-17T22:55:02+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.68
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "published": "2026-12-18T01:02:00+00:00"
+        },
+        {
+          "summary": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "published": "2026-12-17T19:55:41+00:00"
+        },
+        {
+          "summary": "2026 年度单词：AI 时代，我们更需要「能动性」",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-18T03:07:10+00:00"
+        },
+        {
+          "summary": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-18T03:00:11+00:00"
+        },
+        {
+          "summary": "Lovable now lets you vibe-code native iOS and Android apps",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "published": "2026-12-17T18:09:35+00:00"
+        },
+        {
+          "summary": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "published": "2026-12-17T21:01:55-05:00"
+        },
+        {
+          "summary": "Googlebooks are getting a new Apps Lab for running Linux apps",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+          "published": "2026-12-17T17:00:03-05:00"
+        },
+        {
+          "summary": "Mercor acknowledges customers paused projects after security incident",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "published": "2026-12-17T20:58:38+00:00"
+        },
+        {
+          "summary": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+          "published": "2026-12-18T02:34:47+00:00"
+        },
+        {
+          "summary": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-18T00:30:11+00:00"
+        },
+        {
+          "summary": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "source": "The GitHub Blog",
+          "source_type": "first_party",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "published": "2026-12-17T23:34:10+00:00"
+        },
+        {
+          "summary": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+          "published": "2026-12-18T00:09:49+00:00"
+        },
+        {
+          "summary": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+          "published": "2026-12-17T18:52:44-05:00"
+        },
+        {
+          "summary": "Scout Motors will manufacture an Audi vehicle in the US",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
+          "published": "2026-12-17T23:25:27+00:00"
+        },
+        {
+          "summary": "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+          "published": "2026-12-17T19:18:22+00:00"
+        },
+        {
+          "summary": "The Gear That’s Helping Me Become a Minimalist Traveler",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+          "published": "2026-12-17T23:18:08+00:00"
+        },
+        {
+          "summary": "Dreame drops out of CES 2027 amid signs of financial trouble",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+          "published": "2026-12-17T18:05:35-05:00"
+        },
+        {
+          "summary": "TikTok fined $2 billion—largest yet under strict EU tech law",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+          "published": "2026-12-17T18:46:25+00:00"
+        },
+        {
+          "summary": "NYC passes bill limiting Amazon's control over delivery drivers",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
+          "published": "2026-12-17T22:15:00+00:00"
+        },
+        {
+          "summary": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T23:22:33+00:00"
+        },
+        {
+          "summary": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+          "published": "2026-12-17T21:19:42+00:00"
+        },
+        {
+          "summary": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+          "published": "2026-12-17T23:09:06+00:00"
+        },
+        {
+          "summary": "Here are Apple's 2026 top free iPhone apps in the US",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/",
+          "published": "2026-12-17T21:00:00+00:00"
+        },
+        {
+          "summary": "Howard Lutnick Blames Everyone Else Over Nvidia Chip Smuggling",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/howard-lutnick-blames-everyone-else-over-nvidia-chip-smuggling",
+          "published": "2026-12-17T22:55:02+00:00"
+        },
+        {
+          "summary": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+          "published": "2026-12-17T16:51:38+00:00"
+        },
+        {
+          "summary": "Celebrate the holidays with this nanoscale Christmas tree",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+          "published": "2026-12-17T20:51:14+00:00"
+        },
+        {
+          "summary": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+          "published": "2026-12-17T22:51:00+00:00"
+        },
+        {
+          "summary": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+          "published": "2026-12-17T20:47:10+00:00"
+        },
+        {
+          "summary": "What smart people are saying about Howard Lutnick’s Senate grilling over Nvidia chip smuggling",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/howard-lutnick-senate-hearing-reactions-nvidia-china-smart-people-say-2026-12",
+          "published": "2026-12-17T22:45:48+00:00"
+        },
+        {
+          "summary": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+          "published": "2026-12-17T19:36:49+00:00"
+        },
+        {
+          "summary": "Lutnick Faults Bessent, Greer at Nvidia Chip Hearing",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/lutnick-faults-bessent-greer-at-nvidia-chip-hearing",
+          "published": "2026-12-17T21:34:46+00:00"
+        },
+        {
+          "summary": "How Nvidia’s Chips Transformed A.I. Technology",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
+          "published": "2026-12-17T17:13:49+00:00"
+        },
+        {
+          "summary": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+          "published": "2026-12-17T18:30:17+00:00"
+        },
+        {
+          "summary": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+          "published": "2026-12-17T19:22:20+00:00"
+        },
+        {
+          "summary": "Mathocalypse Tracker",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+          "published": "2026-12-18T00:33:39+00:00"
+        },
+        {
+          "summary": "Π1: Expanding the Horizon of Physical Autonomy",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.pi.website/blog/pi1",
+          "published": "2026-12-18T00:32:18+00:00"
+        },
+        {
+          "summary": "Watch the 2026 MLS Cup live on Apple TV",
+          "source": "Apple Newsroom",
+          "source_type": "first_party",
+          "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+          "published": "2026-12-17T14:59:13.771000+00:00"
+        },
+        {
+          "summary": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://github.com/FedNazar/KittenRed",
+          "published": "2026-12-17T22:46:15+00:00"
+        },
+        {
+          "summary": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://lukstei.com/dsh-plugins/",
+          "published": "2026-12-17T22:30:17+00:00"
+        },
+        {
+          "summary": "Howard Lutnick grilled by Senate over Nvidia chips flowing to China: 'Look, smuggling happens'",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/howard-lutnick-senate-testimony-smuggling-happens-ai-chips-nvidia-huang-2026-12",
+          "published": "2026-12-17T15:14:55+00:00"
+        },
+        {
+          "summary": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+          "published": "2026-12-17T13:10:00+00:00"
+        },
+        {
+          "summary": "XCD 1,7/65E 评测：从哈苏新一代「镜皇」，看到中画幅摄影的未来",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1701692?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-17T12:21:36+00:00"
+        },
+        {
+          "summary": "Why is the world so worried about China’s control of rare earths?",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+          "published": "2026-12-17T11:00:00+00:00"
+        },
+        {
+          "summary": "These 10 charts show what changed in AI in 2026",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "published": "2026-12-17T09:40:09+00:00"
+        },
+        {
+          "summary": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T03:28:01+00:00"
+        }
+      ]
+    },
+    "business": {
+      "name_zh": "商业",
+      "name_en": "Business",
+      "articles": [
+        {
+          "summary_zh": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
+          "summary_en": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/india-pharma-stocks-outshine-market-in-2026-on-weight-loss-drug-boom",
+          "published": "2026-12-18T02:30:02+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 4.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 11.08
+        },
+        {
+          "summary_zh": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "summary_en": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "published": "2026-12-18T03:10:30+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 4.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.74
+        },
+        {
+          "summary_zh": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+          "summary_en": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+          "published": "2026-12-18T01:07:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 3.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.73
+        },
+        {
+          "summary_zh": "European Central Bank Raises Rates for Third Time This Year",
+          "summary_en": "European Central Bank Raises Rates for Third Time This Year",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+          "published": "2026-12-17T19:06:38+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 4.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.23
+        },
+        {
+          "summary_zh": "Everybody's Business: Is Musk Coming for Your Phone? (Podcast)",
+          "summary_en": "Everybody's Business: Is Musk Coming for Your Phone? (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-18/everybody-s-business-is-musk-coming-for-your-phone-podcast",
+          "published": "2026-12-18T02:08:13+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.98
+        },
+        {
+          "summary_zh": "Crypto thefts soar past $9bn to new high, researchers say",
+          "summary_en": "Crypto thefts soar past $9bn to new high, researchers say",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T02:13:28+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.01
+        },
+        {
+          "summary_zh": "Nespresso fans say shrinkflation has come for their morning coffee: 'What the hell is this?'",
+          "summary_en": "Nespresso fans say shrinkflation has come for their morning coffee: 'What the hell is this?'",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/nespresso-fans-complain-shrinkflation-coffee-pods-weaker-taste-company-response-2026-12",
+          "published": "2026-12-18T01:50:49+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.91
+        },
+        {
+          "summary_zh": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "summary_en": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "published": "2026-12-17T17:00:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 2.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.9
+        },
+        {
+          "summary_zh": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+          "summary_en": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+          "source": "FRB: Press Release - All Releases",
+          "source_type": "first_party",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+          "published": "2026-12-17T20:30:00+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.78
+        },
+        {
+          "summary_zh": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+          "summary_en": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+          "published": "2026-12-17T17:00:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.0,
+            "ai": 2.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.9
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/india-pharma-stocks-outshine-market-in-2026-on-weight-loss-drug-boom",
+          "published": "2026-12-18T02:30:02+00:00"
+        },
+        {
+          "summary": "Yen Holds Gains After BOJ Raises Rates With Two Dissents",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
+          "published": "2026-12-18T02:57:38+00:00"
+        },
+        {
+          "summary": "Hong Kong Finance Elite Snap Up Luxury Homes After Deal Boom",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video",
+          "published": "2026-12-18T02:27:54+00:00"
+        },
+        {
+          "summary": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "published": "2026-12-18T03:10:30+00:00"
+        },
+        {
+          "summary": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+          "published": "2026-12-18T01:07:00+00:00"
+        },
+        {
+          "summary": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+          "published": "2026-12-17T23:11:00+00:00"
+        },
+        {
+          "summary": "European Central Bank Raises Rates for Third Time This Year",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+          "published": "2026-12-17T19:06:38+00:00"
+        },
+        {
+          "summary": "Copper Heads for Weekly Advance as AI Trade Spurs Profit-Taking",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
+          "published": "2026-12-18T02:35:08+00:00"
+        },
+        {
+          "summary": "Everybody's Business: Is Musk Coming for Your Phone? (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-18/everybody-s-business-is-musk-coming-for-your-phone-podcast",
+          "published": "2026-12-18T02:08:13+00:00"
+        },
+        {
+          "summary": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+          "published": "2026-12-17T23:53:32+00:00"
+        },
+        {
+          "summary": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+          "published": "2026-12-18T01:45:00+00:00"
+        },
+        {
+          "summary": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+          "published": "2026-12-17T21:44:00+00:00"
+        },
+        {
+          "summary": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "published": "2026-12-17T23:21:06+00:00"
+        },
+        {
+          "summary": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+          "published": "2026-12-17T22:15:31+00:00"
+        },
+        {
+          "summary": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+          "published": "2026-12-18T03:11:51+00:00"
+        },
+        {
+          "summary": "Japan Declares Its Deflationary Days Over",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+          "published": "2026-12-18T03:04:31+00:00"
+        },
+        {
+          "summary": "Congress Overrides Trump's Epstein Veto, Lutnick Shifts Blame",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-18/congress-overrides-trump-s-epstein-veto-lutnick-shifts-blame",
+          "published": "2026-12-18T02:55:38+00:00"
+        },
+        {
+          "summary": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
+          "published": "2026-12-18T02:41:20+00:00"
+        },
+        {
+          "summary": "Elizabeth Holmes Seeks to Toss Verdict Over Misconduct Claim",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/elizabeth-holmes-claims-prosecutor-misconduct-in-theranos-case",
+          "published": "2026-12-18T02:25:44+00:00"
+        },
+        {
+          "summary": "Crypto thefts soar past $9bn to new high, researchers say",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T02:13:28+00:00"
+        },
+        {
+          "summary": "Stock Movers: Micron, Nike, Lennar (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-17/stock-movers-micron-nike-lennar-podcast",
+          "published": "2026-12-17T22:06:34+00:00"
+        },
+        {
+          "summary": "Nespresso fans say shrinkflation has come for their morning coffee: 'What the hell is this?'",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/nespresso-fans-complain-shrinkflation-coffee-pods-weaker-taste-company-response-2026-12",
+          "published": "2026-12-18T01:50:49+00:00"
+        },
+        {
+          "summary": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "published": "2026-12-17T17:00:00+00:00"
+        },
+        {
+          "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+          "source": "FRB: Press Release - All Releases",
+          "source_type": "first_party",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+          "published": "2026-12-17T20:30:00+00:00"
+        },
+        {
+          "summary": "Anduril expects to be valued above $105 billion in upcoming funding round",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/anduril-valued-above-105-billion-in-upcoming-2027-round-2026-12",
+          "published": "2026-12-17T20:03:24+00:00"
+        },
+        {
+          "summary": "Amazon versus Walmart – the race for faster delivery",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T00:02:50+00:00"
+        },
+        {
+          "summary": "Why some cyclists run red lights - and what could stop them",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-18T00:01:55+00:00"
+        },
+        {
+          "summary": "More toilet paper, fewer delivery routes: NYC small businesses size up the new delivery law",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/new-york-city-small-businesses-react-to-new-delivery-legislation-2026-12",
+          "published": "2026-12-17T23:51:15+00:00"
+        },
+        {
+          "summary": "'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12",
+          "published": "2026-12-17T23:20:13+00:00"
+        },
+        {
+          "summary": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+          "published": "2026-12-17T17:00:00+00:00"
+        },
+        {
+          "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+          "source": "FRB: Press Release - All Releases",
+          "source_type": "first_party",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+          "published": "2026-12-17T16:00:00+00:00"
+        },
+        {
+          "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+          "source": "FRB: Press Release - All Releases",
+          "source_type": "first_party",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+          "published": "2026-12-17T16:00:00+00:00"
+        },
+        {
+          "summary": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-17T20:47:12+00:00"
+        },
+        {
+          "summary": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+          "published": "2026-12-17T21:45:45+00:00"
+        },
+        {
+          "summary": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+          "published": "2026-12-17T21:03:48+00:00"
+        },
+        {
+          "summary": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+          "published": "2026-12-17T20:52:29+00:00"
+        },
+        {
+          "summary": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
+          "published": "2026-12-17T20:17:58+00:00"
+        },
+        {
+          "summary": "Apple and Micron announce $8.5 billion deal for American-made memory",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+          "published": "2026-12-17T19:51:27+00:00"
+        },
+        {
+          "summary": "Small pipes could be a big business—if Autofac can automate it",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+          "published": "2026-12-17T19:30:32+00:00"
+        },
+        {
+          "summary": "Google Finance lands on iPhone with a dedicated iOS app",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+          "published": "2026-12-17T19:01:29+00:00"
+        },
+        {
+          "summary": "ESA member states approve 1% of funding required for human spaceflight program",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+          "published": "2026-12-17T12:15:24+00:00"
+        },
+        {
+          "summary": "Autonomy Levels of AI in Business Operations",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.25861",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "Price of Anarchy in First-Price Agentic Markets under Distributional Ambiguity",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.26081",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.26870",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "Finding Needles in the Haystack: Long-Tail Data Valuation in Real-Synthetic Mixtures",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2511.13640",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "A Theory of the Effect of Overparameterization on the Loss of Plasticity in Continual Learning",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.25645",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.26865",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.25171",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "Near-Optimal Regret in U-Calibration for Every Proper Loss",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.25866",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "AI will redraw the boundaries of companies",
+          "source": "Finance & economics",
+          "source_type": "original_reporting",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+          "published": "2026-12-17T10:26:02+00:00"
+        }
+      ]
+    },
+    "ai": {
+      "name_zh": "AI 发展",
+      "name_en": "AI Development",
+      "articles": [
+        {
+          "summary_zh": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "summary_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "published": "2026-12-17T22:51:03+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 3.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 12.36
+        },
+        {
+          "summary_zh": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+          "summary_en": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+          "published": "2026-12-17T18:31:34+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 3.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 11.28
+        },
+        {
+          "summary_zh": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+          "summary_en": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+          "published": "2026-12-17T16:00:00+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 2.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 11.15
+        },
+        {
+          "summary_zh": "Global post-election report",
+          "summary_en": "Global post-election report",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/global-post-election-report",
+          "published": "2026-12-17T17:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 10.4
+        },
+        {
+          "summary_zh": "Introducing EmbeddingGemma for Biomedicine",
+          "summary_en": "Introducing EmbeddingGemma for Biomedicine",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "published": "2026-12-17T17:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.9
+        },
+        {
+          "summary_zh": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+          "summary_en": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.25636",
+          "published": "2026-12-17T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.7
+        },
+        {
+          "summary_zh": "$\\texttt{Multi}^2$: Hierarchical Multi-Agent Decision-Making with LLM-Based Agents in Interactive Environments",
+          "summary_en": "$\\texttt{Multi}^2$: Hierarchical Multi-Agent Decision-Making with LLM-Based Agents in Interactive Environments",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2606.03698",
+          "published": "2026-12-17T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.7
+        },
+        {
+          "summary_zh": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "summary_en": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "published": "2026-12-18T01:32:25+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 2.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.84
+        },
+        {
+          "summary_zh": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+          "summary_en": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "published": "2026-12-17T15:21:16+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 2.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.29
+        },
+        {
+          "summary_zh": "Flexible Floating Point Precision and Analysis in CCCL",
+          "summary_en": "Flexible Floating Point Precision and Analysis in CCCL",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+          "published": "2026-12-17T17:39:15+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 10.56
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "published": "2026-12-17T22:51:03+00:00"
+        },
+        {
+          "summary": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+          "published": "2026-12-17T18:31:34+00:00"
+        },
+        {
+          "summary": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+          "published": "2026-12-17T16:00:00+00:00"
+        },
+        {
+          "summary": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+          "published": "2026-12-17T18:00:00+00:00"
+        },
+        {
+          "summary": "Flexible Floating Point Precision and Analysis in CCCL",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+          "published": "2026-12-17T17:39:15+00:00"
+        },
+        {
+          "summary": "Global post-election report",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/global-post-election-report",
+          "published": "2026-12-17T17:00:00+00:00"
+        },
+        {
+          "summary": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+          "source": "NVIDIA Technical Blog",
+          "source_type": "first_party",
+          "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+          "published": "2026-12-17T16:00:00+00:00"
+        },
+        {
+          "summary": "Build and refine dashboards through conversation in AWS Quick",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+          "published": "2026-12-17T21:02:54+00:00"
+        },
+        {
+          "summary": "Where to split large models across GPU nodes, Part 1: Training",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+          "published": "2026-12-17T16:07:20+00:00"
+        },
+        {
+          "summary": "Where to split large models across GPU nodes, Part 2: Inference",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+          "published": "2026-12-17T16:07:06+00:00"
+        },
+        {
+          "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "published": "2026-12-17T19:24:18+00:00"
+        },
+        {
+          "summary": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "published": "2026-12-17T17:52:43+00:00"
+        },
+        {
+          "summary": "Introducing EmbeddingGemma for Biomedicine",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "published": "2026-12-17T17:00:00+00:00"
+        },
+        {
+          "summary": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.25636",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2611.22245",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.04613",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.12436",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "$\\texttt{Multi}^2$: Hierarchical Multi-Agent Decision-Making with LLM-Based Agents in Interactive Environments",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2606.03698",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "What artists taught us about creative tools in 2026",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+          "published": "2026-12-17T14:00:00+00:00"
+        },
+        {
+          "summary": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.25436",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.25446",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "Silent Failures in Tool-Using LLM Agents",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.26750",
+          "published": "2026-12-17T00:00:00-05:00"
+        },
+        {
+          "summary": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "published": "2026-12-18T01:32:25+00:00"
+        },
+        {
+          "summary": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "published": "2026-12-17T17:00:00+00:00"
+        },
+        {
+          "summary": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "published": "2026-12-17T15:21:16+00:00"
+        },
+        {
+          "summary": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "published": "2026-12-17T14:30:22+00:00"
+        }
+      ]
+    }
+  }
+}
