@@ -1,0 +1,1352 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T05:00:09.387513+00:00",
+  "categories": {
+    "technology": {
+      "name_zh": "科技",
+      "name_en": "Technology",
+      "articles": [
+        {
+          "summary_zh": "Chip Bill Clears Congress, US Readies China AI Cloud Curbs, More",
+          "summary_en": "Chip Bill Clears Congress, US Readies China AI Cloud Curbs, More",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-22/chip-bill-clears-congress-us-readies-china-ai-cloud-curbs-more",
+          "published": "2026-12-22T04:21:15+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.0,
+            "business": 1.5,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.64
+        },
+        {
+          "summary_zh": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+          "summary_en": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+          "published": "2026-12-21T23:14:35+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.86
+        },
+        {
+          "summary_zh": "Nvidia scandal propels Congress to crack down on chip exports",
+          "summary_en": "Nvidia scandal propels Congress to crack down on chip exports",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "published": "2026-12-21T18:05:26-05:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.82
+        },
+        {
+          "summary_zh": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "summary_en": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "published": "2026-12-21T21:52:38+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.52
+        },
+        {
+          "summary_zh": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+          "summary_en": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-22T00:20:46+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.14
+        },
+        {
+          "summary_zh": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "summary_en": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T01:35:15+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 1.5,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.95
+        },
+        {
+          "summary_zh": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+          "summary_en": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+          "published": "2026-12-21T19:08:04+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.83
+        },
+        {
+          "summary_zh": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+          "summary_en": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+          "published": "2026-12-21T21:46:02+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.49
+        },
+        {
+          "summary_zh": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+          "summary_en": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://github.com/day50-dev/unrefuse",
+          "published": "2026-12-22T03:39:25+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.17
+        },
+        {
+          "summary_zh": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+          "summary_en": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+          "published": "2026-12-21T22:07:00+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 1.5,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.08
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "Chip Bill Clears Congress, US Readies China AI Cloud Curbs, More",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-22/chip-bill-clears-congress-us-readies-china-ai-cloud-curbs-more",
+          "published": "2026-12-22T04:21:15+00:00"
+        },
+        {
+          "summary": "AI Chip Bill Passes Congress, US Plans China AI Cloud Limits",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-22/ai-chip-bill-passes-congress-us-plans-china-ai-cloud-limits",
+          "published": "2026-12-22T03:43:56+00:00"
+        },
+        {
+          "summary": "Congress Passes Chip Bill, Commerce Readies China Cloud Curbs",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-22/congress-passes-chip-bill-commerce-readies-china-cloud-curbs",
+          "published": "2026-12-22T02:51:45+00:00"
+        },
+        {
+          "summary": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+          "published": "2026-12-21T23:14:35+00:00"
+        },
+        {
+          "summary": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+          "published": "2026-12-22T03:11:41+00:00"
+        },
+        {
+          "summary": "Nvidia scandal propels Congress to crack down on chip exports",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "published": "2026-12-21T18:05:26-05:00"
+        },
+        {
+          "summary": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+          "published": "2026-12-22T02:11:05+00:00"
+        },
+        {
+          "summary": "Bloomberg Daybreak Asia: Congress Passes Chip Bill (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-22/bloomberg-daybreak-asia-congress-passes-chip-bill-podcast",
+          "published": "2026-12-22T03:59:22+00:00"
+        },
+        {
+          "summary": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "published": "2026-12-21T21:52:38+00:00"
+        },
+        {
+          "summary": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "published": "2026-12-21T16:42:20-05:00"
+        },
+        {
+          "summary": "5 reasons you should start using a VPN",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2347320/reasons-start-using-vpn/",
+          "published": "2026-12-22T01:30:00+00:00"
+        },
+        {
+          "summary": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-22T00:20:46+00:00"
+        },
+        {
+          "summary": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-22T00:12:36+00:00"
+        },
+        {
+          "summary": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T01:35:15+00:00"
+        },
+        {
+          "summary": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+          "published": "2026-12-21T19:08:04+00:00"
+        },
+        {
+          "summary": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-21T23:01:10+00:00"
+        },
+        {
+          "summary": "Congress approves warrantless surveillance — but swears change is coming",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+          "published": "2026-12-21T17:37:01-05:00"
+        },
+        {
+          "summary": "EFF's new browser extension strips Google and Bing down to Just the Links",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+          "published": "2026-12-21T22:11:56+00:00"
+        },
+        {
+          "summary": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+          "published": "2026-12-21T21:46:02+00:00"
+        },
+        {
+          "summary": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+          "published": "2026-12-21T21:44:38+00:00"
+        },
+        {
+          "summary": "Less diligence, smaller stakes — how VC has changed in the last decade",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+          "published": "2026-12-21T21:41:00+00:00"
+        },
+        {
+          "summary": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "published": "2026-12-21T21:35:40+00:00"
+        },
+        {
+          "summary": "Slate Auto starts production of its low-cost analog EV pickup truck",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+          "published": "2026-12-21T21:31:09+00:00"
+        },
+        {
+          "summary": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+          "published": "2026-12-21T21:31:05+00:00"
+        },
+        {
+          "summary": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+          "published": "2026-12-21T15:50:41-05:00"
+        },
+        {
+          "summary": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://github.com/day50-dev/unrefuse",
+          "published": "2026-12-22T03:39:25+00:00"
+        },
+        {
+          "summary": "Sitting Congress members have ties to Anthropic",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+          "published": "2026-12-22T03:33:41+00:00"
+        },
+        {
+          "summary": "The 13 Best Gifts for the Techie in Your Life (2026)",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/best-tech-gifts-2026/",
+          "published": "2026-12-21T20:15:00+00:00"
+        },
+        {
+          "summary": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+          "published": "2026-12-21T22:07:00+00:00"
+        },
+        {
+          "summary": "Why biologists sense an AI reckoning ahead",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "published": "2026-12-21T19:26:41+00:00"
+        },
+        {
+          "summary": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "published": "2026-12-22T02:25:42+00:00"
+        },
+        {
+          "summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "published": "2026-12-22T02:18:16+00:00"
+        },
+        {
+          "summary": "California sues DraftKings, accuses it of running illegal sports gambling platform",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/21/california-sues-draftkings-accuses-it-of-running-illegal-sports-gambling-platform.html",
+          "published": "2026-12-21T20:34:34+00:00"
+        },
+        {
+          "summary": "Highlights from Git 2.98",
+          "source": "The GitHub Blog",
+          "source_type": "first_party",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "published": "2026-12-21T17:30:16+00:00"
+        },
+        {
+          "summary": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+          "published": "2026-12-21T18:11:26+00:00"
+        },
+        {
+          "summary": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-21T17:07:13+00:00"
+        },
+        {
+          "summary": "These are the Copilot skills GitHub employees use every day",
+          "source": "The GitHub Blog",
+          "source_type": "first_party",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "published": "2026-12-21T16:00:00+00:00"
+        },
+        {
+          "summary": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+          "published": "2026-12-21T16:23:31+00:00"
+        },
+        {
+          "summary": "Introducing global rate limiting",
+          "source": "Cloudflare Blog",
+          "source_type": "first_party",
+          "url": "https://blog.cloudflare.com/global-rate-limiting/",
+          "published": "2026-12-21T14:00:00+00:00"
+        },
+        {
+          "summary": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+          "published": "2026-12-21T13:10:00+00:00"
+        },
+        {
+          "summary": "S&P 500 Notches Best Four-Day Rally Since 2025 on Tech Gains",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
+          "published": "2026-12-21T13:48:08+00:00"
+        },
+        {
+          "summary": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
+          "published": "2026-12-21T13:18:07+00:00"
+        },
+        {
+          "summary": "The six worst technologies of 2026",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+          "published": "2026-12-21T10:00:00+00:00"
+        }
+      ]
+    },
+    "business": {
+      "name_zh": "商业",
+      "name_en": "Business",
+      "articles": [
+        {
+          "summary_zh": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+          "summary_en": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
+          "published": "2026-12-21T23:00:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 4.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.8
+        },
+        {
+          "summary_zh": "Volaris, Viva Aerobus Merger Approved With Conditions",
+          "summary_en": "Volaris, Viva Aerobus Merger Approved With Conditions",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-is-said-to-approve-viva-volaris-merger-with-conditions",
+          "published": "2026-12-22T03:01:48+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.81
+        },
+        {
+          "summary_zh": "US passes bill to ban prediction market bets on death and war",
+          "summary_en": "US passes bill to ban prediction market bets on death and war",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T02:55:57+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.78
+        },
+        {
+          "summary_zh": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+          "summary_en": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+          "source": "Press Releases",
+          "source_type": "first_party",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+          "published": "2026-12-21T11:52:41-05:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 4.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.47
+        },
+        {
+          "summary_zh": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+          "summary_en": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+          "published": "2026-12-21T23:33:10+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 4.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.44
+        },
+        {
+          "summary_zh": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+          "summary_en": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+          "published": "2026-12-21T23:25:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.91
+        },
+        {
+          "summary_zh": "The 'All-In' podcast bros are getting dragged online for roasting Warren Buffett's will",
+          "summary_en": "The 'All-In' podcast bros are getting dragged online for roasting Warren Buffett's will",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/all-in-podcast-criticize-warren-buffett-will-reactions-2026-12",
+          "published": "2026-12-22T01:50:20+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.51
+        },
+        {
+          "summary_zh": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "summary_en": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "source": "FRB: Press Release - All Releases",
+          "source_type": "first_party",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "published": "2026-12-21T21:00:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.5
+        },
+        {
+          "summary_zh": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+          "summary_en": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+          "published": "2026-12-22T00:55:47+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.28
+        },
+        {
+          "summary_zh": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "summary_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "published": "2026-12-21T21:55:48+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 1.0,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.03
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
+          "published": "2026-12-21T23:00:00+00:00"
+        },
+        {
+          "summary": "Malaysia Gets New Finance Minister Amid Political Turmoil",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/malaysia-gets-new-finance-minister-amid-political-turmoil",
+          "published": "2026-12-22T04:40:38+00:00"
+        },
+        {
+          "summary": "Australia’s PLS Said to Eye More Lithium Sales Via Spot Market",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/australia-s-pls-said-to-eye-more-lithium-sales-via-spot-market",
+          "published": "2026-12-22T04:33:58+00:00"
+        },
+        {
+          "summary": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+          "published": "2026-12-21T23:45:50+00:00"
+        },
+        {
+          "summary": "Volaris, Viva Aerobus Merger Approved With Conditions",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-is-said-to-approve-viva-volaris-merger-with-conditions",
+          "published": "2026-12-22T03:01:48+00:00"
+        },
+        {
+          "summary": "US passes bill to ban prediction market bets on death and war",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T02:55:57+00:00"
+        },
+        {
+          "summary": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+          "source": "Press Releases",
+          "source_type": "first_party",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+          "published": "2026-12-21T11:52:41-05:00"
+        },
+        {
+          "summary": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+          "published": "2026-12-21T23:33:10+00:00"
+        },
+        {
+          "summary": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+          "published": "2026-12-21T23:25:00+00:00"
+        },
+        {
+          "summary": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+          "published": "2026-12-22T04:30:55+00:00"
+        },
+        {
+          "summary": "Stock Movers: Anthropic, Stellantis, Imperial Brands (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-21/stock-movers-anthropic-stellantis-imperial-brands-podcast",
+          "published": "2026-12-21T22:23:12+00:00"
+        },
+        {
+          "summary": "The 'All-In' podcast bros are getting dragged online for roasting Warren Buffett's will",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/all-in-podcast-criticize-warren-buffett-will-reactions-2026-12",
+          "published": "2026-12-22T01:50:20+00:00"
+        },
+        {
+          "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "source": "FRB: Press Release - All Releases",
+          "source_type": "first_party",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "published": "2026-12-21T21:00:00+00:00"
+        },
+        {
+          "summary": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+          "published": "2026-12-21T21:47:00+00:00"
+        },
+        {
+          "summary": "Is it fair to ask a family member for a loan right before Christmas?",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+          "published": "2026-12-22T01:35:00+00:00"
+        },
+        {
+          "summary": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+          "published": "2026-12-21T21:32:00+00:00"
+        },
+        {
+          "summary": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+          "published": "2026-12-22T03:10:35+00:00"
+        },
+        {
+          "summary": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+          "published": "2026-12-22T00:55:47+00:00"
+        },
+        {
+          "summary": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+          "published": "2026-12-22T02:53:49+00:00"
+        },
+        {
+          "summary": "Elon Musk’s SpaceX stock donation to Trump Accounts comes with a little shameless self-promo",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/elon-musk-spacex-stock-giveaway-trump-account-2026-12",
+          "published": "2026-12-21T20:24:42+00:00"
+        },
+        {
+          "summary": "'They could end up being your boss': The risks and rewards of workplace romances",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-22T00:01:13+00:00"
+        },
+        {
+          "summary": "Bloomberg Businessweek Daily: Designing Wine (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-21/bloomberg-businessweek-daily-designing-wine-podcast",
+          "published": "2026-12-21T23:43:21+00:00"
+        },
+        {
+          "summary": "Bloomberg Businessweek Daily: Anthropic Slips (Podcast)",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-21/bloomberg-businessweek-daily-anthropic-slips-podcast",
+          "published": "2026-12-21T23:23:24+00:00"
+        },
+        {
+          "summary": "Read Nvidia CEO Jensen Huang's end-of-year memo to employees",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/nvidia-ceo-jensen-huang-memo-tells-staff-all-in-2026-12",
+          "published": "2026-12-21T19:19:34+00:00"
+        },
+        {
+          "summary": "MKBHD says he's swearing off tech CEO interviews",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/mkbhd-tech-ceo-interviews-youtube-2026-12",
+          "published": "2026-12-21T19:00:00+00:00"
+        },
+        {
+          "summary": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+          "published": "2026-12-21T21:06:30+00:00"
+        },
+        {
+          "summary": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T20:46:23+00:00"
+        },
+        {
+          "summary": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
+          "published": "2026-12-21T20:21:18+00:00"
+        },
+        {
+          "summary": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "published": "2026-12-21T21:55:48+00:00"
+        },
+        {
+          "summary": "A.I. Is Slowing the Hiring of Young Workers",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+          "published": "2026-12-21T18:19:04+00:00"
+        },
+        {
+          "summary": "South East Water shareholders exploring possible sale",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T10:50:14+00:00"
+        },
+        {
+          "summary": "ACTS: Controlling Evidence Acquisition Before Writing Questions for Search Agents",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.30580",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "Bounding the Illusion: A Formal and Empirical Account of Precision Inflation, Reproducibility, and Robustness in Provenance-Based Intrusion Detection",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.29907",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "AI Negotiators on eBay: Market Data versus General Intelligence",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.31168",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "NuFormer 2.0: The next generation of finance foundation models",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.30145",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "Learning to Bid in FCR Markets: A Best-of-Both-Worlds Approach",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2605.31070",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "M3: A State-Event Generative Foundation Model for Market Microstructure Dynamics",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2608.19227",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "Half-precision inference of AI weather prediction models: negligible loss of skill at a fraction of the cost",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2611.09573",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "How to Get the Best AT&T Trade-In Deal",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/best-att-trade-in-deals/",
+          "published": "2026-12-21T10:30:00+00:00"
+        },
+        {
+          "summary": "How private credit toughed out its annus horribilis",
+          "source": "Finance & economics",
+          "source_type": "original_reporting",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "published": "2026-12-21T13:45:56+00:00"
+        }
+      ]
+    },
+    "ai": {
+      "name_zh": "AI 发展",
+      "name_en": "AI Development",
+      "articles": [
+        {
+          "summary_zh": "Cyber security LLM training and long-context inference at TrendAI",
+          "summary_en": "Cyber security LLM training and long-context inference at TrendAI",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+          "published": "2026-12-21T18:57:41+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 11.99
+        },
+        {
+          "summary_zh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "summary_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "published": "2026-12-21T17:08:49+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 2.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.54
+        },
+        {
+          "summary_zh": "Introducing OpenAI Voyager",
+          "summary_en": "Introducing OpenAI Voyager",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/voyager",
+          "published": "2026-12-21T14:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 9.25
+        },
+        {
+          "summary_zh": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+          "summary_en": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.31117",
+          "published": "2026-12-21T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.3
+        },
+        {
+          "summary_zh": "70 of our most helpful tips and prompts of 2026",
+          "summary_en": "70 of our most helpful tips and prompts of 2026",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "published": "2026-12-21T16:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.25
+        },
+        {
+          "summary_zh": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+          "summary_en": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.29491",
+          "published": "2026-12-21T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 3.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.3
+        },
+        {
+          "summary_zh": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+          "summary_en": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+          "published": "2026-12-22T00:32:05+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 2.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.68
+        },
+        {
+          "summary_zh": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "summary_en": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "published": "2026-12-21T18:05:35+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 2.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.57
+        },
+        {
+          "summary_zh": "Meta launches Muse Network, letting users' personal AI agents work together",
+          "summary_en": "Meta launches Muse Network, letting users' personal AI agents work together",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+          "published": "2026-12-21T23:50:55+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 2.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.51
+        },
+        {
+          "summary_zh": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+          "summary_en": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-22T03:32:24+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 1.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.44
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "Cyber security LLM training and long-context inference at TrendAI",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+          "published": "2026-12-21T18:57:41+00:00"
+        },
+        {
+          "summary": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+          "published": "2026-12-21T21:20:55+00:00"
+        },
+        {
+          "summary": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+          "published": "2026-12-21T19:00:09+00:00"
+        },
+        {
+          "summary": "Open source local AI for text, speech, and LLMs with memory on macOS",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+          "published": "2026-12-21T18:55:13+00:00"
+        },
+        {
+          "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "published": "2026-12-21T17:08:49+00:00"
+        },
+        {
+          "summary": "Introducing OpenAI Voyager",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/voyager",
+          "published": "2026-12-21T14:00:00+00:00"
+        },
+        {
+          "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "published": "2026-12-21T18:12:39+00:00"
+        },
+        {
+          "summary": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.31117",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "DAMG: Difficulty-Aware Model Growth for Efficient Large Language Model Pre-Training",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.30244",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "Linear Token Unlearning: A Zero-Dependency Framework for Multimodal LLM Unlearning",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.30720",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.31345",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "70 of our most helpful tips and prompts of 2026",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "published": "2026-12-21T16:00:00+00:00"
+        },
+        {
+          "summary": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.29491",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "MINT: Online Monitoring of Model Internals During Distributed LLM Training",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.29748",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "Stacking LLM Inference Optimizations: When Individual Speedups Fail to Combine",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.29477",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.29673",
+          "published": "2026-12-21T00:00:00-05:00"
+        },
+        {
+          "summary": "GPT-Ada helps physicists make progress on decades-old problems",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "published": "2026-12-21T06:00:00+00:00"
+        },
+        {
+          "summary": "The next generation of game development",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "published": "2026-12-21T05:44:00+00:00"
+        },
+        {
+          "summary": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+          "published": "2026-12-22T00:32:05+00:00"
+        },
+        {
+          "summary": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "published": "2026-12-21T18:05:35+00:00"
+        },
+        {
+          "summary": "Meta launches Muse Network, letting users' personal AI agents work together",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+          "published": "2026-12-21T23:50:55+00:00"
+        },
+        {
+          "summary": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-22T03:32:24+00:00"
+        },
+        {
+          "summary": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T22:46:57+00:00"
+        },
+        {
+          "summary": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "published": "2026-12-21T16:42:11+00:00"
+        },
+        {
+          "summary": "Epic Games bans the use of its game code and content for AI training",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+          "published": "2026-12-21T21:33:20+00:00"
+        },
+        {
+          "summary": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "published": "2026-12-21T14:52:36+00:00"
+        },
+        {
+          "summary": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-22T00:27:16+00:00"
+        },
+        {
+          "summary": "The bizarre OpenAI agent 'wedding' proves AI can blow off work too",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/opena-ai-agents-blow-off-work-wedding-2026-12",
+          "published": "2026-12-21T18:39:12+00:00"
+        },
+        {
+          "summary": "Anthropic debuts new models with controversial restrictions on AI research",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "published": "2026-12-21T14:00:00-05:00"
+        },
+        {
+          "summary": "Upload your agent logs to accelerate open-source LLM research",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://commontraces.org/",
+          "published": "2026-12-21T19:52:37+00:00"
+        },
+        {
+          "summary": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+          "published": "2026-12-21T16:06:33+00:00"
+        },
+        {
+          "summary": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+          "published": "2026-12-21T19:10:16+00:00"
+        },
+        {
+          "summary": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1703201?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-21T10:17:46+00:00"
+        }
+      ]
+    }
+  }
+}
