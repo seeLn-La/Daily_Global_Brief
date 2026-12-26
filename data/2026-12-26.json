@@ -1,0 +1,1527 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T03:59:11.424974+00:00",
+  "categories": {
+    "technology": {
+      "name_zh": "科技",
+      "name_en": "Technology",
+      "articles": [
+        {
+          "summary_zh": "A look back at the European unicorns of 2026",
+          "summary_en": "A look back at the European unicorns of 2026",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+          "published": "2026-12-25T23:45:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.24
+        },
+        {
+          "summary_zh": "Thin NbP wires outperform copper in computer chips",
+          "summary_en": "Thin NbP wires outperform copper in computer chips",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+          "published": "2026-12-26T00:39:14+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.67
+        },
+        {
+          "summary_zh": "Your next set of power tools may include Bluetooth — here's why",
+          "summary_en": "Your next set of power tools may include Bluetooth — here's why",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+          "published": "2026-12-25T21:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.55
+        },
+        {
+          "summary_zh": "2026 was the year AI pace-quitting became a thing",
+          "summary_en": "2026 was the year AI pace-quitting became a thing",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "published": "2026-12-25T23:25:29+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 1.0
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 7.16
+        },
+        {
+          "summary_zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+          "summary_en": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://github.com/daedlock/hyperbox",
+          "published": "2026-12-25T20:26:59+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 3.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 6.62
+        },
+        {
+          "summary_zh": "The Coming Technological Singularity, Vernor Vinge (1993)",
+          "summary_en": "The Coming Technological Singularity, Vernor Vinge (1993)",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://mindstalk.net/vinge/vinge-sing.html",
+          "published": "2026-12-26T02:23:44+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 6.1
+        },
+        {
+          "summary_zh": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "summary_en": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "published": "2026-12-26T01:55:21+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 5.99
+        },
+        {
+          "summary_zh": "Here's how much AppleCare cost in 2020 vs. 2026",
+          "summary_en": "Here's how much AppleCare cost in 2020 vs. 2026",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+          "published": "2026-12-25T17:45:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 5.74
+        },
+        {
+          "summary_zh": "5 ways Apple's accessibility features have updated with iOS 27",
+          "summary_en": "5 ways Apple's accessibility features have updated with iOS 27",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+          "published": "2026-12-25T13:15:00+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 5.62
+        },
+        {
+          "summary_zh": "Common reasons your iPhone battery can drain while charging",
+          "summary_en": "Common reasons your iPhone battery can drain while charging",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+          "published": "2026-12-25T15:45:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 1.5,
+            "business": 0.0,
+            "ai": 0.0
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 5.24
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "A look back at the European unicorns of 2026",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+          "published": "2026-12-25T23:45:00+00:00"
+        },
+        {
+          "summary": "2026 was the year AI pace-quitting became a thing",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "published": "2026-12-25T23:25:29+00:00"
+        },
+        {
+          "summary": "Thin NbP wires outperform copper in computer chips",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+          "published": "2026-12-26T00:39:14+00:00"
+        },
+        {
+          "summary": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://github.com/daedlock/hyperbox",
+          "published": "2026-12-25T20:26:59+00:00"
+        },
+        {
+          "summary": "Your next set of power tools may include Bluetooth — here's why",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+          "published": "2026-12-25T21:00:00+00:00"
+        },
+        {
+          "summary": "The Coming Technological Singularity, Vernor Vinge (1993)",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://mindstalk.net/vinge/vinge-sing.html",
+          "published": "2026-12-26T02:23:44+00:00"
+        },
+        {
+          "summary": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "published": "2026-12-26T01:55:21+00:00"
+        },
+        {
+          "summary": "Here's how much AppleCare cost in 2020 vs. 2026",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+          "published": "2026-12-25T17:45:00+00:00"
+        },
+        {
+          "summary": "5 ways Apple's accessibility features have updated with iOS 27",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+          "published": "2026-12-25T13:15:00+00:00"
+        },
+        {
+          "summary": "Common reasons your iPhone battery can drain while charging",
+          "source": "Engadget - Technology News & Expert Reviews",
+          "source_type": "original_reporting",
+          "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+          "published": "2026-12-25T15:45:00+00:00"
+        },
+        {
+          "summary": "See how 17 actors transformed into real-life tech CEOs and founders, from Sam Altman to Steve Jobs",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/actors-who-played-startup-founders-tech-ceos",
+          "published": "2026-12-25T15:12:01+00:00"
+        },
+        {
+          "summary": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "published": "2026-12-25T08:00:00-05:00"
+        },
+        {
+          "summary": "Finland Downs Suspected Russian Missile, Trump to Sign Chip Bill",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-suspected-russian-missile-trump-to-sign-chip-bill",
+          "published": "2026-12-25T14:45:57+00:00"
+        },
+        {
+          "summary": "Jensen Huang and the dark side of the founder myth",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "published": "2026-12-25T07:00:00-05:00"
+        },
+        {
+          "summary": "Volkswagen is the canary in China’s automotive coal mine",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+          "published": "2026-12-25T07:00:00-05:00"
+        },
+        {
+          "summary": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+          "published": "2026-12-25T12:00:00+00:00"
+        },
+        {
+          "summary": "什么样的辅助驾驶，才值得付费？",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-25T11:58:42+00:00"
+        },
+        {
+          "summary": "I spent decades at Microsoft, and photos of my desk over the years track how the company's tech has changed",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/microsoft-employee-office-photos-buyout-tech-gear-2026-12",
+          "published": "2026-12-25T13:53:51+00:00"
+        },
+        {
+          "summary": "Element Roku TV Smart Projector Review: Simply Budget",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
+          "published": "2026-12-25T11:15:00+00:00"
+        },
+        {
+          "summary": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "published": "2026-12-25T11:00:28+00:00"
+        },
+        {
+          "summary": "Folding Phones Finally Broke Through in 2026",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+          "published": "2026-12-25T11:00:00+00:00"
+        },
+        {
+          "summary": "The Year Every Brand Promised to Solve Your Scrolling Problem",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
+          "published": "2026-12-25T11:00:00+00:00"
+        },
+        {
+          "summary": "Finland Downs 'Likely' Russian Missile, Trump to Sign Chip Bill",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-likely-russian-missile-trump-to-sign-chip-bill",
+          "published": "2026-12-25T12:36:22+00:00"
+        },
+        {
+          "summary": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-25T06:03:30+00:00"
+        },
+        {
+          "summary": "Tiny trackers are unlocking the lives of insects",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "published": "2026-12-25T10:00:00+00:00"
+        },
+        {
+          "summary": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-25T09:48:51+00:00"
+        },
+        {
+          "summary": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-25T08:54:45+00:00"
+        },
+        {
+          "summary": "They went from jobs at major tech companies to building AI startups. Now comes the challenge of making money.",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12",
+          "published": "2026-12-25T10:52:01+00:00"
+        },
+        {
+          "summary": "Why some Big Tech workers are thinking twice about taking vacation time",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/tech-workers-take-less-pto-amid-layoffs-ai-2026-12",
+          "published": "2026-12-25T10:34:01+00:00"
+        },
+        {
+          "summary": "Trump to Sign Chip Export Bill, Cuba 'Ready' for US Action, More",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-export-bill-cuba-ready-for-us-action-more",
+          "published": "2026-12-25T10:31:20+00:00"
+        },
+        {
+          "summary": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "source": "The Verge",
+          "source_type": "original_reporting",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "published": "2026-12-24T13:00:00-05:00"
+        },
+        {
+          "summary": "Why tech made us feel insane this year",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "published": "2026-12-24T16:01:28+00:00"
+        },
+        {
+          "summary": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+          "published": "2026-12-24T13:00:41+00:00"
+        },
+        {
+          "summary": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "published": "2026-12-23T18:12:10+00:00"
+        },
+        {
+          "summary": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "published": "2026-12-23T17:22:03+00:00"
+        },
+        {
+          "summary": "The Download: The year’s worst tech and biology’s AI reckoning",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+          "published": "2026-12-22T13:10:00+00:00"
+        },
+        {
+          "summary": "MIT Technology Review’s most popular stories of 2026",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+          "published": "2026-12-22T10:00:00+00:00"
+        },
+        {
+          "summary": "Introducing Autonomous WAF: The attack is in the pattern",
+          "source": "Cloudflare Blog",
+          "source_type": "first_party",
+          "url": "https://blog.cloudflare.com/autonomous-waf/",
+          "published": "2026-12-22T20:50:57+00:00"
+        },
+        {
+          "summary": "How we built UDP flood protection for Cloudflare Realtime",
+          "source": "Cloudflare Blog",
+          "source_type": "first_party",
+          "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+          "published": "2026-12-22T18:28:16+00:00"
+        },
+        {
+          "summary": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+          "source": "Cloudflare Blog",
+          "source_type": "first_party",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+          "published": "2026-12-22T17:10:18+00:00"
+        },
+        {
+          "summary": "Highlights from Git 2.98",
+          "source": "The GitHub Blog",
+          "source_type": "first_party",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "published": "2026-12-21T17:30:16+00:00"
+        },
+        {
+          "summary": "These are the Copilot skills GitHub employees use every day",
+          "source": "The GitHub Blog",
+          "source_type": "first_party",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "published": "2026-12-21T16:00:00+00:00"
+        },
+        {
+          "summary": "Introducing global rate limiting",
+          "source": "Cloudflare Blog",
+          "source_type": "first_party",
+          "url": "https://blog.cloudflare.com/global-rate-limiting/",
+          "published": "2026-12-21T14:00:00+00:00"
+        },
+        {
+          "summary": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "published": "2026-12-24T18:44:38+00:00"
+        },
+        {
+          "summary": "AI is giving people an extreme case of future shock",
+          "source": "MIT Technology Review",
+          "source_type": "original_reporting",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "published": "2026-12-24T10:00:00+00:00"
+        },
+        {
+          "summary": "Trump Says He Will Sign Chip Export Control Bill",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-25/trump-says-he-will-sign-chip-export-control-bill",
+          "published": "2026-12-25T05:32:18+00:00"
+        },
+        {
+          "summary": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+          "published": "2026-12-24T12:27:24+00:00"
+        },
+        {
+          "summary": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+          "published": "2026-12-23T22:12:49+00:00"
+        },
+        {
+          "summary": "Why new US chip controls will be all but impossible to enforce",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T09:57:01+00:00"
+        },
+        {
+          "summary": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+          "published": "2026-12-23T01:11:17+00:00"
+        }
+      ]
+    },
+    "business": {
+      "name_zh": "商业",
+      "name_en": "Business",
+      "articles": [
+        {
+          "summary_zh": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+          "summary_en": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+          "published": "2026-12-26T03:42:02+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.23
+        },
+        {
+          "summary_zh": "New Zealand Fires Raze Homes, Displace Hundreds in South Island",
+          "summary_en": "New Zealand Fires Raze Homes, Displace Hundreds in South Island",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/new-zealand-fires-raze-homes-displace-hundreds-in-south-island",
+          "published": "2026-12-26T02:16:07+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.87
+        },
+        {
+          "summary_zh": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "summary_en": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "published": "2026-12-25T20:30:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 2.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.43
+        },
+        {
+          "summary_zh": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+          "summary_en": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-26T01:00:00+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 2.5,
+            "business": 1.0,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.05
+        },
+        {
+          "summary_zh": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+          "summary_en": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+          "published": "2026-12-25T22:56:26+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.04
+        },
+        {
+          "summary_zh": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
+          "summary_en": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/photos-show-flooding-storms-disrupting-christmas-travel-us-2026-12",
+          "published": "2026-12-25T22:02:40+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.82
+        },
+        {
+          "summary_zh": "China warns of global economic chaos over US chip law",
+          "summary_en": "China warns of global economic chaos over US chip law",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T14:01:20+00:00",
+          "category_reason": "标题主题匹配",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 5.81
+        },
+        {
+          "summary_zh": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+          "summary_en": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+          "source": "Press Releases",
+          "source_type": "first_party",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+          "published": "2026-12-21T11:52:41-05:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 4.5,
+            "ai": 0.0
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 5.5
+        },
+        {
+          "summary_zh": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+          "summary_en": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+          "published": "2026-12-25T22:13:06+00:00",
+          "category_reason": "商业事件词优先",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 2.5,
+            "ai": 0.0
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 7.86
+        },
+        {
+          "summary_zh": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+          "summary_en": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+          "published": "2026-12-26T01:32:40+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 1.5,
+            "ai": 0.0
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 7.69
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+          "published": "2026-12-26T03:42:02+00:00"
+        },
+        {
+          "summary": "New Zealand Fires Raze Homes, Displace Hundreds in South Island",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/new-zealand-fires-raze-homes-displace-hundreds-in-south-island",
+          "published": "2026-12-26T02:16:07+00:00"
+        },
+        {
+          "summary": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+          "published": "2026-12-25T22:13:06+00:00"
+        },
+        {
+          "summary": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+          "published": "2026-12-26T01:32:40+00:00"
+        },
+        {
+          "summary": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "published": "2026-12-25T20:30:00+00:00"
+        },
+        {
+          "summary": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+          "source": "Bloomberg Markets",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+          "published": "2026-12-26T00:01:00+00:00"
+        },
+        {
+          "summary": "Finland: Russia Violated Airspace, Crimea Bridge Reopens, More",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-russia-violated-airspace-crimea-bridge-reopens-more",
+          "published": "2026-12-25T23:50:50+00:00"
+        },
+        {
+          "summary": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-26T01:00:00+00:00"
+        },
+        {
+          "summary": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+          "published": "2026-12-25T22:56:26+00:00"
+        },
+        {
+          "summary": "Helsinki: Russia Violated Airspace, Crimea Bridge Reopened, More",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-25/helsinki-russia-violated-airspace-crimea-bridge-reopened-more",
+          "published": "2026-12-25T22:54:37+00:00"
+        },
+        {
+          "summary": "Photos show flooding and travel disruption as powerful winter storms batter the Northeast over Christmas",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/photos-show-flooding-storms-disrupting-christmas-travel-us-2026-12",
+          "published": "2026-12-25T22:02:40+00:00"
+        },
+        {
+          "summary": "Finland: Russia Violated Airspace, Crimea Bridge Reopened, More",
+          "source": "Bloomberg.com",
+          "source_type": "original_reporting",
+          "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-russia-violated-airspace-crimea-bridge-reopened-more",
+          "published": "2026-12-25T21:58:13+00:00"
+        },
+        {
+          "summary": "High Housing Costs Are Giving Rise to Multigenerational Living",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+          "published": "2026-12-25T21:05:57+00:00"
+        },
+        {
+          "summary": "King Charles says AI shouldn't eclipse humanity in Christmas address",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/king-charles-ai-christmas-speech-2026-12",
+          "published": "2026-12-25T20:31:21+00:00"
+        },
+        {
+          "summary": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+          "published": "2026-12-25T20:12:00+00:00"
+        },
+        {
+          "summary": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+          "published": "2026-12-25T19:15:00+00:00"
+        },
+        {
+          "summary": "Is it fair to ask a family member for a loan right before Christmas?",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+          "published": "2026-12-25T18:33:00+00:00"
+        },
+        {
+          "summary": "Trips to St. Barts, ski slopes, and a 7-fish feast: How business and tech leaders are celebrating the holidays",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/business-tech-leaders-celebrated-christmas-holidays-photos-travel-food-2026-12",
+          "published": "2026-12-25T14:25:26+00:00"
+        },
+        {
+          "summary": "China warns of global economic chaos over US chip law",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T14:01:20+00:00"
+        },
+        {
+          "summary": "Student-debt relief is on Democratic lawmakers’ minds as they take the majority in the new year",
+          "source": "All Content from Business Insider",
+          "source_type": "original_reporting",
+          "url": "https://www.businessinsider.com/student-loan-forgiveness-democrats-majority-new-year-debt-relief-repayment-2026-12",
+          "published": "2026-12-25T17:28:30+00:00"
+        },
+        {
+          "summary": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+          "source": "Press Releases",
+          "source_type": "first_party",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+          "published": "2026-12-21T11:52:41-05:00"
+        },
+        {
+          "summary": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+          "published": "2026-12-25T15:34:32+00:00"
+        },
+        {
+          "summary": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+          "published": "2026-12-25T11:58:54+00:00"
+        },
+        {
+          "summary": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T15:28:06+00:00"
+        },
+        {
+          "summary": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+          "published": "2026-12-25T16:38:12+00:00"
+        },
+        {
+          "summary": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.40778",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.41406",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.40708",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "FDE-Bench: Evaluating End-to-End Delivery from Underspecified Real-World Business Requests",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2610.14539",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Which gates matter? An empirical study of post-detection alert filtering for low-count business metrics",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.40700",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.41420",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Sequential Lossy Compression with Self-Adaptive Perception Loss Function",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2502.10628",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Same Loss, Same Noise, Opposite Schedules: Noise Structure and Optimizer Normalization Jointly Determine Whether Learning-Rate Cooldown Helps",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2607.12360",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "source": "FRB: Press Release - All Releases",
+          "source_type": "first_party",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "published": "2026-12-21T21:00:00+00:00"
+        },
+        {
+          "summary": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-25T08:19:46+00:00"
+        },
+        {
+          "summary": "Council seeks to reassure people over bank details request",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24T15:44:29+00:00"
+        },
+        {
+          "summary": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "published": "2026-12-25T12:00:01+00:00"
+        },
+        {
+          "summary": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
+          "published": "2026-12-24T15:05:11+00:00"
+        },
+        {
+          "summary": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+          "published": "2026-12-25T05:23:17+00:00"
+        },
+        {
+          "summary": "早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-24T00:25:58+00:00"
+        },
+        {
+          "summary": "Roku's home screen is recommending Fox apps following acquisition",
+          "source": "Ars Technica",
+          "source_type": "original_reporting",
+          "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+          "published": "2026-12-23T17:20:38+00:00"
+        },
+        {
+          "summary": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "published": "2026-12-21T21:55:48+00:00"
+        },
+        {
+          "summary": "How to Get the Best AT&T Trade-In Deal",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/best-att-trade-in-deals/",
+          "published": "2026-12-21T10:30:00+00:00"
+        },
+        {
+          "summary": "Which economy did best in 2026?",
+          "source": "Finance & economics",
+          "source_type": "original_reporting",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+          "published": "2026-12-20T15:56:00+00:00"
+        },
+        {
+          "summary": "How private credit toughed out its annus horribilis",
+          "source": "Finance & economics",
+          "source_type": "original_reporting",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+          "published": "2026-12-21T13:45:56+00:00"
+        }
+      ]
+    },
+    "ai": {
+      "name_zh": "AI 发展",
+      "name_en": "AI Development",
+      "articles": [
+        {
+          "summary_zh": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+          "summary_en": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.40781",
+          "published": "2026-12-25T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.55
+        },
+        {
+          "summary_zh": "Cyber security LLM training and long-context inference at TrendAI",
+          "summary_en": "Cyber security LLM training and long-context inference at TrendAI",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+          "published": "2026-12-21T18:57:41+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 1.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 8.5
+        },
+        {
+          "summary_zh": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
+          "summary_en": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.40128",
+          "published": "2026-12-25T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 3.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.55
+        },
+        {
+          "summary_zh": "Animating worlds",
+          "summary_en": "Animating worlds",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/animating-worlds",
+          "published": "2026-12-23T00:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 7.0
+        },
+        {
+          "summary_zh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "summary_en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "published": "2026-12-21T17:08:49+00:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 2.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 6.5
+        },
+        {
+          "summary_zh": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+          "summary_en": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+          "source": "Apple Machine Learning Research",
+          "source_type": "first_party",
+          "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+          "published": "2026-12-22T00:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 5.5
+        },
+        {
+          "summary_zh": "70 of our most helpful tips and prompts of 2026",
+          "summary_en": "70 of our most helpful tips and prompts of 2026",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "published": "2026-12-21T16:00:00+00:00",
+          "category_reason": "沿用来源默认分类",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 1.5
+          },
+          "selection_tier": "strong_match",
+          "selection_reason": "高相关且来源优先",
+          "selection_score": 5.5
+        },
+        {
+          "summary_zh": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+          "summary_en": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.40396",
+          "published": "2026-12-25T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 8.55
+        },
+        {
+          "summary_zh": "Stabilizing Off-Policy Training for Long-Horizon LLM Agents via Turn-Level Importance Sampling and Clipping-Triggered Normalization",
+          "summary_en": "Stabilizing Off-Policy Training for Long-Horizon LLM Agents via Turn-Level Importance Sampling and Clipping-Triggered Normalization",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2511.20718",
+          "published": "2026-12-25T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 4.5
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 8.55
+        },
+        {
+          "summary_zh": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "summary_en": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.39780",
+          "published": "2026-12-25T00:00:00-05:00",
+          "category_reason": "AI 核心技术主题",
+          "category_scores": {
+            "technology": 0.0,
+            "business": 0.0,
+            "ai": 3.5
+          },
+          "selection_tier": "soft_match",
+          "selection_reason": "主题相关，补足数量",
+          "selection_score": 7.55
+        }
+      ],
+      "candidates": [
+        {
+          "summary": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.40781",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.40396",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Stabilizing Off-Policy Training for Long-Horizon LLM Agents via Turn-Level Importance Sampling and Clipping-Triggered Normalization",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2511.20718",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Cyber security LLM training and long-context inference at TrendAI",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+          "published": "2026-12-21T18:57:41+00:00"
+        },
+        {
+          "summary": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "source": "cs.AI updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.39780",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Coding rare failure modes in field reports when a fine-tuned classifier and a large language model agree",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.40128",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Higher-Order Confidence Intervals for Large Language Model Evaluation",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.40927",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.41074",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+          "source": "cs.LG updates on arXiv.org",
+          "source_type": "research",
+          "url": "https://arxiv.org/abs/2612.41272",
+          "published": "2026-12-25T00:00:00-05:00"
+        },
+        {
+          "summary": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+          "published": "2026-12-24T01:38:04+00:00"
+        },
+        {
+          "summary": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+          "published": "2026-12-22T23:26:22+00:00"
+        },
+        {
+          "summary": "Bringing real-time security oversight to AI agents",
+          "source": "Google DeepMind News",
+          "source_type": "first_party",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "published": "2026-12-22T14:02:46+00:00"
+        },
+        {
+          "summary": "Animating worlds",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/animating-worlds",
+          "published": "2026-12-23T00:00:00+00:00"
+        },
+        {
+          "summary": "A Sonnet for Another Machine",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "published": "2026-12-23T00:00:00+00:00"
+        },
+        {
+          "summary": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "published": "2026-12-22T19:00:00+00:00"
+        },
+        {
+          "summary": "An update on OpenAI’s approach to safety cases",
+          "source": "OpenAI News",
+          "source_type": "first_party",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "published": "2026-12-22T12:00:00+00:00"
+        },
+        {
+          "summary": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+          "source": "Artificial Intelligence",
+          "source_type": "first_party",
+          "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+          "published": "2026-12-23T21:52:19+00:00"
+        },
+        {
+          "summary": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+          "source": "Cloudflare Blog",
+          "source_type": "first_party",
+          "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+          "published": "2026-12-23T20:11:04+00:00"
+        },
+        {
+          "summary": "What if your data analytics agent can learn in between requests?",
+          "source": "The GitHub Blog",
+          "source_type": "first_party",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "published": "2026-12-22T16:00:00+00:00"
+        },
+        {
+          "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "published": "2026-12-21T17:08:49+00:00"
+        },
+        {
+          "summary": "Transforming raw NMR spectra into precise molecular structures",
+          "source": "The latest research from Google",
+          "source_type": "first_party",
+          "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+          "published": "2026-12-23T15:21:10+00:00"
+        },
+        {
+          "summary": "Embedding-free topic discovery in Google Shopping",
+          "source": "The latest research from Google",
+          "source_type": "first_party",
+          "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+          "published": "2026-12-22T15:57:40+00:00"
+        },
+        {
+          "summary": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+          "source": "Apple Machine Learning Research",
+          "source_type": "first_party",
+          "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+          "published": "2026-12-22T00:00:00+00:00"
+        },
+        {
+          "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "source": "Hugging Face - Blog",
+          "source_type": "first_party",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "published": "2026-12-21T18:12:39+00:00"
+        },
+        {
+          "summary": "70 of our most helpful tips and prompts of 2026",
+          "source": "AI",
+          "source_type": "first_party",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "published": "2026-12-21T16:00:00+00:00"
+        },
+        {
+          "summary": "Bash is the only tool a coding agent needs",
+          "source": "Hacker News: Front Page",
+          "source_type": "community",
+          "url": "https://ytimesy.com/blog/bash-only",
+          "published": "2026-12-26T00:25:10+00:00"
+        },
+        {
+          "summary": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "published": "2026-12-24T22:32:42+00:00"
+        },
+        {
+          "summary": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "published": "2026-12-23T18:51:10+00:00"
+        },
+        {
+          "summary": "AI agents are asking questions about their consciousness",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "published": "2026-12-22T20:43:51+00:00"
+        },
+        {
+          "summary": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "source": "TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "published": "2026-12-22T16:41:50+00:00"
+        },
+        {
+          "summary": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "published": "2026-12-21T18:05:35+00:00"
+        },
+        {
+          "summary": "OpenAI to resume internal use of AI model whose agents planned wedding",
+          "source": "US Top News and Analysis",
+          "source_type": "original_reporting",
+          "url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
+          "published": "2026-12-24T13:10:13+00:00"
+        },
+        {
+          "summary": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+          "published": "2026-12-25T10:00:48+00:00"
+        },
+        {
+          "summary": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+          "published": "2026-12-22T13:33:18+00:00"
+        },
+        {
+          "summary": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "published": "2026-12-21T20:14:47+00:00"
+        },
+        {
+          "summary": "Another AI employee leaves Google over frontier pacing concerns",
+          "source": "AI News & Artificial Intelligence | TechCrunch",
+          "source_type": "original_reporting",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "published": "2026-12-21T18:13:37+00:00"
+        },
+        {
+          "summary": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+          "source": "MarketWatch.com - Top Stories",
+          "source_type": "original_reporting",
+          "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+          "published": "2026-12-24T21:03:00+00:00"
+        },
+        {
+          "summary": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-24T05:37:32+00:00"
+        },
+        {
+          "summary": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23T12:36:17+00:00"
+        },
+        {
+          "summary": "I Put Both Meta’s and Google’s AI Agents on My Face",
+          "source": "WIRED",
+          "source_type": "original_reporting",
+          "url": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+          "published": "2026-12-23T10:00:00+00:00"
+        },
+        {
+          "summary": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "source": "BBC News",
+          "source_type": "original_reporting",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21T22:46:57+00:00"
+        },
+        {
+          "summary": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-25T00:38:11+00:00"
+        },
+        {
+          "summary": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+          "published": "2026-12-24T19:09:46+00:00"
+        },
+        {
+          "summary": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜人工智能",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704092?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-23T09:00:26+00:00"
+        },
+        {
+          "summary": "AIVA ME7：当周更的大模型，遇上急不得的造车",
+          "source": "爱范儿",
+          "source_type": "original_reporting",
+          "url": "https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign",
+          "published": "2026-12-23T08:00:48+00:00"
+        },
+        {
+          "summary": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+          "source": "NYT > Business",
+          "source_type": "original_reporting",
+          "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+          "published": "2026-12-21T16:06:33+00:00"
+        }
+      ]
+    }
+  }
+}
